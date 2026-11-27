@@ -1,0 +1,93 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4fc381d53c2a0b12"
+	group: "66A41F5A854CCE0C"
+	icon: {
+		components: {
+			"ftbquests:icon": "minecraft:textures/entity_icon/cat/red.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "4FC381D53C2A0B12"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0A59B810F658507C"
+			tasks: [{
+				icon: {
+					id: "createsandustry:cat_litter"
+				}
+				id: "60C7C97CBC457D56"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "createsandustry:cat_litter"
+				type: "observation"
+			}]
+			x: -6.5d
+			y: -0.5d
+		}
+		{
+			id: "6956EEC378B8106C"
+			tasks: [{
+				id: "54AB32CB07F4FE47"
+				item: { count: 1, id: "laowu:cat_dough" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			id: "1AE0D02D7CA53652"
+			tasks: [{
+				id: "02D1E151413711BC"
+				item: { components: { "minecraft:custom_data": { LaoWuCatAttributes: { Current: { attack: 82, health: 30, intelligence: 8, luck: 18, speed: 6, stamina: 25 }, Potential: { attack: 82, health: 76, intelligence: 74, luck: 20, speed: 11, stamina: 73 }, Version: 3 }, LaoWuCatGenome: { Regions: { body_front: "minecraft:red", body_rear: "minecraft:red", ears: "minecraft:red", front_legs: "minecraft:red", head_primary: "minecraft:red", head_secondary: "minecraft:red", hind_legs: "minecraft:red", left_eye: "minecraft:red", muzzle: "minecraft:red", right_eye: "minecraft:red", tail: "minecraft:red" }, Version: 2 }, LaoWuCatTexture: "minecraft:textures/entity/cat/red.png", LaoWuCatTraits: { Traits: [ { Id: "laowu:tail_held_high", Level: 1 }, { Id: "laowu:air_raid_siren", Level: 1 } ], Version: 1 }, LaoWuCatVariant: "minecraft:red" } }, count: 1, id: "laowu:cat_pancake" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			id: "5E430ED820FD09B8"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:textures/entity_icon/cat/calico.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "503FA49F242C4545"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:cat"
+				type: "observation"
+			}]
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			id: "0E7B8550A4BA78EC"
+			tasks: [{
+				id: "777377DDD03548FC"
+				item: { count: 1, id: "createsandustry:mysterious_lump" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			id: "597B9B1974E186FA"
+			tasks: [{
+				id: "2A4A2FF07C23272E"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(create:seats)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -0.5d
+		}
+	]
+}

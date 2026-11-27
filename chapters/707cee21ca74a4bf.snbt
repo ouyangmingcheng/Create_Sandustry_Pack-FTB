@@ -1,0 +1,260 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "707cee21ca74a4bf"
+	group: "5CCE5E3F311FA5B8"
+	icon: {
+		id: "poopsky:golden_poop"
+	}
+	id: "707CEE21CA74A4BF"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0E458E5A8CCB6B5F"
+			tasks: [{
+				icon: {
+					id: "minecraft:carved_pumpkin"
+				}
+				id: "3366C3E5F07B0A1F"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:carved_pumpkin"
+				type: "observation"
+			}]
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0E458E5A8CCB6B5F"]
+			id: "37192AC324A873A3"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:textures/entity_icon/blaze.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "6B171D86421F7D65"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:blaze"
+				type: "observation"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0E458E5A8CCB6B5F"]
+			id: "6CBB8B147DDF06AB"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:textures/entity_icon/villager/cleric.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "78DF3D560520B9CA"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "'minecraft:villager'"
+				type: "observation"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E458E5A8CCB6B5F"]
+			icon: {
+				components: {
+					"poopsky:fly_type": "normal"
+				}
+				id: "poopsky:fly"
+			}
+			id: "69BD66CE732CE56C"
+			tasks: [{
+				icon: {
+					components: {
+						"poopsky:fly_type": "normal"
+					}
+					id: "poopsky:fly"
+				}
+				id: "79138B7BD83B294A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "poopsky:fly"
+				type: "observation"
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["69BD66CE732CE56C"]
+			id: "223E7F218820E17B"
+			tasks: [{
+				id: "767448DDD7871292"
+				item: { count: 1, id: "poopsky:fly_barrel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["223E7F218820E17B"]
+			id: "30DB2484E7A75086"
+			tasks: [{
+				id: "189A0F2EB6AF17CB"
+				item: { count: 1, id: "poopsky:breeding_chest" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["223E7F218820E17B"]
+			hide_dependent_lines: true
+			id: "461E93521864C5F7"
+			tasks: [{
+				id: "752F8A9D0057B93B"
+				item: { components: { "poopsky:fly_type": "green" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["223E7F218820E17B"]
+			id: "6ABAE7FCAA4279B4"
+			tasks: [{
+				id: "440EA489DB4F444E"
+				item: { components: { "poopsky:fly_type": "white" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["223E7F218820E17B"]
+			hide_dependent_lines: true
+			id: "0351BEFBF656377D"
+			tasks: [{
+				id: "3151E2B36B3F381A"
+				item: { components: { "poopsky:fly_type": "red" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["223E7F218820E17B"]
+			hide_dependent_lines: true
+			id: "05FEB33986EEED4B"
+			tasks: [{
+				id: "6792C7B132252BC6"
+				item: { components: { "poopsky:fly_type": "blue" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["223E7F218820E17B"]
+			id: "2278D1EADDDB9B67"
+			tasks: [{
+				id: "73B42CF556A386D5"
+				item: { components: { "poopsky:fly_type": "black" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["30DB2484E7A75086"]
+			id: "79D8343BCE7057A3"
+			tasks: [{
+				id: "1806C08444D1F233"
+				item: { components: { "poopsky:fly_type": "yellow" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["30DB2484E7A75086"]
+			id: "040916879410DCB9"
+			tasks: [{
+				id: "2351DD8D47E7B1FF"
+				item: { components: { "poopsky:fly_type": "orange" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["30DB2484E7A75086"]
+			id: "2D6F1923C18F4C40"
+			tasks: [{
+				id: "1E6721DF490047DF"
+				item: { components: { "poopsky:fly_type": "cyan" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["30DB2484E7A75086"]
+			id: "29CA66C6659E65F8"
+			tasks: [{
+				id: "703AC4C7EE6E1080"
+				item: { components: { "poopsky:fly_type": "purple" }, count: 1, id: "poopsky:fly" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"79D8343BCE7057A3"
+				"2D6F1923C18F4C40"
+				"040916879410DCB9"
+				"29CA66C6659E65F8"
+				"0351BEFBF656377D"
+				"05FEB33986EEED4B"
+				"461E93521864C5F7"
+			]
+			id: "7DD48BB123FD0B2D"
+			tasks: [{
+				id: "084F5D9F6F67DFDA"
+				item: { components: { "poopsky:toilet_type": "rainbow" }, count: 1, id: "poopsky:hard_toilet" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7DD48BB123FD0B2D"]
+			id: "279694D911C8DD44"
+			tasks: [{
+				id: "7AF0A9B73F300D6C"
+				item: { count: 1, id: "poopsky:golden_poop" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+	]
+}

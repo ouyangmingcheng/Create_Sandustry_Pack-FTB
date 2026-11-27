@@ -1,0 +1,812 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6c658974bbd0cd21"
+	group: "4243E9FACDE3B91E"
+	icon: {
+		components: {
+			"minecraft:enchantments": {
+				levels: {
+					"minecraft:fortune": 1
+				}
+			}
+			"minecraft:repair_cost": 1
+		}
+		id: "minecraft:stone_shovel"
+	}
+	id: "6C658974BBD0CD21"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4BA6C64BBBE74E65"
+				"6CD0349A4BEFF7FE"
+			]
+			id: "0F3217BFCCDA2B06"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "059D0316B5B46F95"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "2A767A9496B359F6"
+				item: { count: 1, id: "createsandustry:residue" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3E4D9E6C01E8320B"]
+			id: "4C529F2432B5AB83"
+			rewards: [{
+				auto: "invisible"
+				id: "6499EEA91E5B5856"
+				ignore_reward_blocking: true
+				stage: "第一章"
+				team_reward: true
+				type: "gamestage"
+			}]
+			shape: "placard_square"
+			size: 1.5d
+			tags: ["create"]
+			tasks: [{
+				id: "3B67DDBB860F7B17"
+				item: { count: 1, id: "createsandustry:burnt_residue" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: -1.0d
+		}
+		{
+			id: "0384021C8AFAFF34"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				biome: "minecraft:ocean"
+				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:textures/misc/underwater.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "4252D20F9C507024"
+				type: "biome"
+			}]
+			x: -12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"284B0F07D3539308"
+				"02C6E2BDECFA56FD"
+				"68FC6C8599E0488D"
+			]
+			id: "5C9F4F1847E6BECF"
+			rewards: [{
+				amount: 10.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:ten_dollar_bill"
+				}
+				id: "2D1B30FB98F4DCC9"
+				type: "jackseconomy:money"
+			}]
+			shape: "placard_diamond"
+			size: 1.5d
+			tags: ["create"]
+			tasks: [{
+				id: "29689A0CC76777B4"
+				item: { count: 1, id: "supplementaries:netherite_trapdoor" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4D0F20D3F5F8FDDC"]
+			id: "4C15E60E12128380"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "010BA947EC1D629B"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [
+				{
+					id: "3124878618B38550"
+					item: { components: { "createdieselgenerators:mold_type": "kubejs:axe" }, count: 1, id: "createdieselgenerators:mold" }
+					type: "item"
+				}
+				{
+					id: "2DE4D502CECD5358"
+					item: { components: { "createdieselgenerators:mold_type": "kubejs:pickaxe" }, count: 1, id: "createdieselgenerators:mold" }
+					type: "item"
+				}
+				{
+					id: "46076225FC3E5D5D"
+					item: { components: { "createdieselgenerators:mold_type": "kubejs:sword" }, count: 1, id: "createdieselgenerators:mold" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4D0F20D3F5F8FDDC"]
+			id: "4467F5EC39666757"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "4B1CC12F2084F70B"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "36B19D6F1D758298"
+				item: { components: { "createdieselgenerators:mold_type": "kubejs:trapdoor" }, count: 1, id: "createdieselgenerators:mold" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2485116D6843B3FB"]
+			id: "284B0F07D3539308"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "0F01C7B9DC3B4A8B"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "438D1D7055F84E01"
+				item: { count: 1, id: "functionalstorage:dripping_upgrade" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -5.25d
+		}
+		{
+			dependencies: ["2485116D6843B3FB"]
+			id: "02C6E2BDECFA56FD"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "011BD0F13A7FFD85"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "669FF7205C296975"
+				item: { count: 1, id: "kaleidoscope_tavern:tap" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["08D1F909B69C7D82"]
+			id: "2485116D6843B3FB"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "6573497A5CFE6527"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "147ED2CB0BD30FF8"
+				item: { count: 1, id: "minecraft:cauldron" }
+				type: "item"
+			}]
+			x: 12.75d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3E4D9E6C01E8320B"]
+			id: "08D1F909B69C7D82"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "015D5F1FE2AF15D5"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "359D85CC5952D2CB"
+				item: { count: 1, id: "minecraft:lava_bucket" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0F3217BFCCDA2B06"]
+			id: "3E4D9E6C01E8320B"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "560653F93D8E53C1"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "40DC465A6F8A30F6"
+				item: { count: 1, id: "minecraft:furnace" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4BA6C64BBBE74E65"]
+			id: "6CD0349A4BEFF7FE"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "4847520BD710FA5D"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [
+				{
+					id: "590EADF56F2D5C27"
+					item: { count: 1, id: "create:andesite_casing" }
+					type: "item"
+				}
+				{
+					id: "101FC840062E21AD"
+					item: { count: 1, id: "create:chute" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["35F27043AEBB3D28"]
+			id: "4BA6C64BBBE74E65"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "0B9CA5331F3599DA"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "6BBDE1DC47732D94"
+				item: { count: 1, id: "create:belt_connector" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["179931F9DFB16CE7"]
+			id: "35F27043AEBB3D28"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "3C4F8C2A29CCD31D"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "2B8ADF57CB7E19EB"
+				item: { count: 1, id: "create:mechanical_mixer" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7415487007373109"]
+			dependency_requirement: "one_completed"
+			id: "179931F9DFB16CE7"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "32C4991E9D562BC9"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "3989A66112E0C6E5"
+				item: { count: 1, id: "create:wrench" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"7415487007373109"
+				"4467F5EC39666757"
+			]
+			id: "68FC6C8599E0488D"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "2C9F2FDB517612B2"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "2A098BF60813CB1B"
+				item: { count: 1, id: "supplementaries:gold_trapdoor" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"7D398D6A0B50B59F"
+				"075831015DA87CDA"
+			]
+			dependency_requirement: "one_completed"
+			id: "7415487007373109"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "5A217331AC349BE4"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "3C7FDBD13417263E"
+				item: { count: 1, id: "minecraft:gold_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4D0F20D3F5F8FDDC"]
+			id: "075831015DA87CDA"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "0B2309666637073A"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "55347A57454EC0A6"
+				item: { components: { "createdieselgenerators:mold_type": "createdieselgenerators:bar" }, count: 1, id: "createdieselgenerators:mold" }
+				type: "item"
+			}]
+			x: 2.9880952380952124d
+			y: -3.0059523809524116d
+		}
+		{
+			dependencies: ["5B5F3E7BE2C033C4"]
+			id: "7D398D6A0B50B59F"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "1DF02F460C21C126"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "0DEBA38D6116C4AD"
+				item: { count: 1, id: "create:basin" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"7D398D6A0B50B59F"
+				"7143CE91C746A9EA"
+			]
+			id: "4D0F20D3F5F8FDDC"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "647EEFCDDEFD8E2E"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "58BBE1CC1C8FB20B"
+				item: { count: 1, id: "kubejs:mold" }
+				type: "item"
+			}]
+			x: 0.9880952380952124d
+			y: -3.0059523809524116d
+		}
+		{
+			dependencies: ["5B5F3E7BE2C033C4"]
+			id: "33E1CA2118BCEB06"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "156C78B81E25824D"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "0A87C89A0CBA8FB3"
+				item: { count: 1, id: "create:blaze_burner" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["5B5F3E7BE2C033C4"]
+			id: "4E2FA03E82C52024"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "1208DCD482AFB629"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "0C6261CD47B39341"
+				item: { count: 1, id: "create:depot" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.75d
+		}
+		{
+			dependencies: ["4E165D0DBD891CD8"]
+			id: "5B5F3E7BE2C033C4"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "7561325CA7B3FBA2"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "5A86F1B31D782EB2"
+				item: { count: 1, id: "create:mechanical_press" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5B5F3E7BE2C033C4"]
+			dependency_requirement: "one_completed"
+			id: "7143CE91C746A9EA"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "6EEB2358F8BC92C2"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "5C6BC44AEA1CB8D4"
+				item: { count: 1, id: "vintageimprovements:curving_press" }
+				type: "item"
+			}]
+			x: -1.0119047619047876d
+			y: -3.0059523809524116d
+		}
+		{
+			dependencies: ["640712CB6F6BE487"]
+			id: "4E165D0DBD891CD8"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "368F6B565B2BD5EF"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "73F5013C3D7923EA"
+				item: { count: 1, id: "create:hand_crank" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4E165D0DBD891CD8"]
+			id: "52BA9971404ECB4C"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "2E843804C141E016"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [
+				{
+					id: "6C4F0C40EB3A01FF"
+					item: { count: 1, id: "create:large_water_wheel" }
+					type: "item"
+				}
+				{
+					id: "3F87AF5127DEC2B8"
+					item: { count: 1, id: "create:water_wheel" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["49A4CB5AB65C2EC6"]
+			id: "0310B4B2870599A8"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "5723ABBAE68E5395"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "1DE8F6683EDBC7A1"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: -4.988095238095262d
+			y: 0.8273809523809277d
+		}
+		{
+			dependencies: [
+				"640712CB6F6BE487"
+				"6DDC04BE3B4768E8"
+			]
+			id: "09DC3899474DA8A7"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "7CEFD5C35710879A"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "774E5B17CB53253E"
+				item: { count: 1, id: "vintageimprovements:belt_grinder" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"0310B4B2870599A8"
+				"46B1FFE43F6189DA"
+			]
+			dependency_requirement: "one_completed"
+			id: "640712CB6F6BE487"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "4D2C58AD9FE706E6"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "097F9136CD2EFE60"
+				item: { count: 1, id: "create:shaft" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			id: "49A4CB5AB65C2EC6"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "1D53BCAD06FFE0B5"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "4604302BB8749D14"
+				item: { count: 1, id: "createsandustry:petrified_sand" }
+				type: "item"
+			}]
+			x: -7.0119047619047805d
+			y: 0.8035714285713951d
+		}
+		{
+			dependencies: ["4C7A088D164D9629"]
+			id: "46B1FFE43F6189DA"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "229645AB2DC02191"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "1E7603DD2BBB7274"
+				item: { count: 1, id: "createsandustry:wet_sand" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -1.0d
+		}
+		{
+			id: "6DDC04BE3B4768E8"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "64955F2248EB8E68"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "6E92DBEE797A05B1"
+				item: { count: 1, id: "kubejs:iron_sandpaper" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"0384021C8AFAFF34"
+				"6DDC04BE3B4768E8"
+			]
+			dependency_requirement: "one_completed"
+			id: "4C7A088D164D9629"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "78C1F94761E6BB1B"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "62846DDB4C5B8B8C"
+				item: { count: 1, id: "minecraft:water_bucket" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4C7A088D164D9629"]
+			id: "3BFAA7DDCDA46DCD"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "5B2DDFC5E425D0D9"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "65138E7873C407F3"
+				item: { count: 1, id: "supplementaries:faucet" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["3BFAA7DDCDA46DCD"]
+			id: "51229DD941DD9591"
+			rewards: [{
+				amount: 1.0d
+				auto: "enabled"
+				icon: {
+					id: "jackseconomy:dollar_bill"
+				}
+				id: "5195EA4627D9FFA3"
+				type: "jackseconomy:money"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "44FB50956C9C4C01"
+				item: { count: 1, id: "fluidlogistics:water_containing_copper_casing" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 2.5d
+		}
+	]
+}

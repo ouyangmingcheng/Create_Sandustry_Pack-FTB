@@ -1,0 +1,1806 @@
+{
+	chapter.3B823D562620D7C2.title: "森罗物语：国味"
+	chapter.3EADFF9C133B6881.title: "森罗物语：烧烤"
+	chapter.4F38E26FBE7BD7EF.title: "森罗物语：下界"
+	chapter.54220FAA82E7C42B.title: "森罗物语：酒馆"
+	chapter.654386C0A6F63E82.title: "森罗物语：末地"
+	chapter.70C2068F71959622.title: "森罗物语：厨房"
+	chapter.7F0A2A13FA87AF22.title: "森罗酒馆：世界名酒"
+	image.0A09625F092B7621.title: "&6&l汤羹炖煮&r  &7（1）"
+	image.0AC25C724CBAFAD3.title: "&6&l甜点小食&r  &7（1）"
+	image.1502D805DA55620B.title: "&6&l风味热菜&r  &7（10）"
+	image.19C11F8849420B5C.title: "&6&l凉菜配食&r  &7（3）"
+	image.1DE2E6BC237DDAC3.title: "&6&l凉拌小菜&r  &7（2）"
+	image.208EAC9C4C6BD69C.title: "&6&l风味烤串&r  &7（6）"
+	image.2410245F5C7D38BA.title: "&6&l大盘宴席&r  &7（8）"
+	image.24B74685C29D7C4C.title: "&6&l烤物小食&r  &7（2）"
+	image.264CFEF1B7FCBAC5.title: "&6&l风味热菜&r  &7（21）"
+	image.27E96CBD3D840B25.title: "&6&l凉菜配食&r  &7（6）"
+	image.2A79F661E6A04849.title: "&6&l大盘宴席&r  &7（9）"
+	image.3AFA4BAE29CCE5D3.title: "&6&l汤羹炖煮&r  &7（4）"
+	image.423F1F0BB6BF0F12.title: "&6&l甜点小食&r  &7（7）"
+	image.45D690717C3655D6.title: "&6&l米面主食&r  &7（13）"
+	image.48538E6D2CC9A9A3.title: "&6&l茶饮奶茶&r  &7（4）"
+	image.4C30230D22FC347D.title: "&6&l米面主食&r  &7（2）"
+	image.4CC9D5833DC310E1.title: "&6&l米面主食&r  &7（11）"
+	image.4D5CE417804DDE8E.title: "&6&l面点小吃&r  &7（1）"
+	image.50007C07D0F63801.title: "&6&l汤羹炖煮&r  &7（12）"
+	image.517F3FE56FA26C4C.title: "&6&l风味热菜&r  &7（3）"
+	image.5631AE65F7DF0527.title: "&6&l基础熟食&r  &7（2）"
+	image.57340E5A93CECD95.title: "&6&l糖果甜食&r  &7（1）"
+	image.579F788559B1760C.title: "&6&l基础熟食&r  &7（4）"
+	image.5BB79E1575AFA553.title: "&6&l米面主食&r  &7（5）"
+	image.6338F254E9CCC468.title: "&6&l茶饮奶茶&r  &7（3）"
+	image.63561665DDC63541.title: "&6&l风味热菜&r  &7（6）"
+	image.68411D93159C3285.title: "&6&l大盘宴席&r  &7（4）"
+	image.70B80B8CDF55951E.title: "&6&l拼盘与整盘点心&r  &7（2）"
+	image.7376B97A9A2FF4B1.title: "&6&l联动点心&r  &7（1）"
+	image.7657AF69DAF7AF39.title: "&6&l甜点小食&r  &7（4）"
+	image.7B4A2401280ED7DF.title: "&6&l汤羹炖煮&r  &7（3）"
+	image.7E5D73DC325FC990.title: "&6&l炭火烤串&r  &7（23）"
+	quest.001AC5FD5345B236.quest_desc: ["收集 1 份&6麻辣疣猪兽拉面&r，放在背包中即可完成；不消耗物品。"]
+	quest.001AC5FD5345B236.quest_subtitle: "米面主食"
+	quest.001AC5FD5345B236.title: "麻辣疣猪兽拉面"
+	quest.004CB288EC8A7FC6.quest_desc: ["收集 1 份&6烈焰永恒牛排&r，放在背包中即可完成；不消耗物品。"]
+	quest.004CB288EC8A7FC6.quest_subtitle: "风味热菜"
+	quest.004CB288EC8A7FC6.title: "烈焰永恒牛排"
+	quest.00C551C07FD47944.quest_desc: [
+		"&6樱花负责把春天带来，葡萄负责把春天留在杯里。&r"
+		""
+		"品酒时说的‘花香’主要由鼻子捕捉，酸与甜则交给味觉判断。先轻轻闻香，再小口尝味道，花香与果香便能分开登场，比一口闷更容易读懂这份春日菜单。"
+		""
+		"&7酒还没入口，脑内的樱花特效已经加载到百分之百。&r"
+	]
+	quest.00C551C07FD47944.quest_subtitle: "酿造酒饮"
+	quest.00C551C07FD47944.title: "樱花葡萄酒"
+	quest.015858F703D00576.quest_desc: ["收集 1 份&6烤包子&r，放在背包中即可完成；不消耗物品。"]
+	quest.015858F703D00576.quest_subtitle: "面点小吃"
+	quest.015858F703D00576.title: "烤包子"
+	quest.016C6D0F18D7C610.quest_desc: [
+		"&6红、绿、蓝三路集合，RGB 灯效直接开到下界档。&r"
+		""
+		"一杯特调常用主题串起颜色、原料与名字，让人还没入口就先走进故事。下界特调拿三种色系原料搭起舞台，又把摸金校尉安排进效果单，吧台与探险队算是正式达成联名。"
+		""
+		"&7别人的酒单写风土，这家的酒单直接写传送门目的地。&r"
+	]
+	quest.016C6D0F18D7C610.quest_subtitle: "调制鸡尾酒"
+	quest.016C6D0F18D7C610.title: "下界特调"
+	quest.02AC49A53CF26D94.quest_desc: ["收集 1 份&6糖醋里脊&r，放在背包中即可完成；不消耗物品。"]
+	quest.02AC49A53CF26D94.quest_subtitle: "风味热菜"
+	quest.02AC49A53CF26D94.title: "糖醋里脊"
+	quest.0384F8A07927BFE3.quest_desc: [
+		"收集 1 份&6一盘水煎包&r，放在背包中即可完成；不消耗物品。"
+		"这里收集整盘成品，与单份食物分别记录。"
+	]
+	quest.0384F8A07927BFE3.quest_subtitle: "拼盘与整盘点心"
+	quest.0384F8A07927BFE3.title: "一盘水煎包"
+	quest.03EAE538FA391890.quest_desc: ["收集 1 份&6熟猪灵肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.03EAE538FA391890.quest_subtitle: "基础熟食"
+	quest.03EAE538FA391890.title: "熟猪灵肉"
+	quest.048AC19FC237679B.quest_desc: ["收集 1 份&6冒菜&r，放在背包中即可完成；不消耗物品。"]
+	quest.048AC19FC237679B.quest_subtitle: "汤羹炖煮"
+	quest.048AC19FC237679B.title: "冒菜"
+	quest.0492D38EA4F55E80.quest_desc: [
+		"&6名字在草丛里蹦跶，口感在甜品柜里躺平。&r"
+		""
+		"绿色蚱蜢把薄荷利口酒、可可利口酒与奶油凑到一起。薄荷送来清凉香气，可可补上巧克力般的甜香，奶油则把口感连成绵密的一体，俨然是杯会微醺的餐后甜点。"
+		""
+		"&7薄荷巧克力党终于在酒馆拥有了自己的常驻席位。&r"
+	]
+	quest.0492D38EA4F55E80.quest_subtitle: "调制鸡尾酒"
+	quest.0492D38EA4F55E80.title: "绿色蚱蜢"
+	quest.061AD0B5814A816D.quest_desc: [
+		"收集 1 份&6紫颂果拼盘&r，放在背包中即可完成；不消耗物品。"
+		"这里收集整盘成品，与单份食物分别记录。"
+	]
+	quest.061AD0B5814A816D.quest_subtitle: "拼盘与整盘点心"
+	quest.061AD0B5814A816D.title: "紫颂果拼盘"
+	quest.063916FF57FDB726.quest_desc: ["收集 1 份&6乌冬面&r，放在背包中即可完成；不消耗物品。"]
+	quest.063916FF57FDB726.quest_subtitle: "米面主食"
+	quest.063916FF57FDB726.title: "乌冬面"
+	quest.065A8F5B93C36B9B.quest_desc: ["收集 1 份&6烤鸡翅&r，放在背包中即可完成；不消耗物品。"]
+	quest.065A8F5B93C36B9B.quest_subtitle: "烤物小食"
+	quest.065A8F5B93C36B9B.title: "烤鸡翅"
+	quest.07A5490884A778FA.quest_desc: [
+		"&6潜行进场，全场开麦。幽匿这桌多少有点节目效果。&r"
+		""
+		"幽匿群落擅长把振动变成信号，深暗之域里的一点动静都很有存在感。两份蓝色系原料与一份淡紫色系原料调成这杯特调，最后把气氛推到尖啸攻击：酒馆的音响系统找到了新方案。"
+		""
+		"&7调酒师问你想听什么，你说随便。于是隔壁桌也听见了。&r"
+	]
+	quest.07A5490884A778FA.quest_subtitle: "调制鸡尾酒"
+	quest.07A5490884A778FA.title: "幽匿特调"
+	quest.080DF1D2FB87DA86.quest_desc: ["收集 1 份&6青椒炒肉盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.080DF1D2FB87DA86.quest_subtitle: "米面主食"
+	quest.080DF1D2FB87DA86.title: "青椒炒肉盖饭"
+	quest.0825946D5C897C0B.quest_desc: ["收集 1 份&6蛋炒饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.0825946D5C897C0B.quest_subtitle: "米面主食"
+	quest.0825946D5C897C0B.title: "蛋炒饭"
+	quest.08EC104691E2FF2D.quest_desc: ["收集 1 份&6滑蛋牛肉盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.08EC104691E2FF2D.quest_subtitle: "米面主食"
+	quest.08EC104691E2FF2D.title: "滑蛋牛肉盖饭"
+	quest.0A05957A6EFE1355.quest_desc: ["收集 1 份&6红烧炽足兽&r，放在背包中即可完成；不消耗物品。"]
+	quest.0A05957A6EFE1355.quest_subtitle: "风味热菜"
+	quest.0A05957A6EFE1355.title: "红烧炽足兽"
+	quest.0A14357EBBE6971A.quest_desc: ["收集 1 份&6填馅虚空海螺&r，放在背包中即可完成；不消耗物品。"]
+	quest.0A14357EBBE6971A.quest_subtitle: "风味热菜"
+	quest.0A14357EBBE6971A.title: "填馅虚空海螺"
+	quest.0A7A9BAC99B6DA18.quest_desc: [
+		"&6Shrimp Cocktail · 鸡尾酒也可以是一道前菜&r"
+		"现实餐饮中的 Shrimp Cocktail 或 Prawn Cocktail，通常指熟虾搭配酱汁的冷前菜，常用杯形器皿盛装。这里的 Cocktail 并不一定指酒精饮料，菜名中的‘鸡尾酒’还可以描述这种混合与呈盘方式。"
+		""
+		"本模组把‘鲜虾鸡尾酒’放进了调饮体系，是带有趣味性的游戏表达。把现实菜品与游戏酒饮分开理解，就不会误以为所有同名菜单项都是把虾直接调进烈酒里。"
+	]
+	quest.0A7A9BAC99B6DA18.quest_subtitle: "调制鸡尾酒"
+	quest.0A7A9BAC99B6DA18.title: "鲜虾鸡尾酒"
+	quest.0A8D9A7587418B6D.quest_desc: ["收集 1 份&6红苕稀饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.0A8D9A7587418B6D.quest_subtitle: "米面主食"
+	quest.0A8D9A7587418B6D.title: "红苕稀饭"
+	quest.0AA0C6129BE84C40.quest_desc: [
+		"收集 1 份&6广式红米肠&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.0AA0C6129BE84C40.quest_subtitle: "大盘宴席"
+	quest.0AA0C6129BE84C40.title: "广式红米肠"
+	quest.0B26877DF47599F8.quest_desc: [
+		"收集 1 份&6炸春卷&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.0B26877DF47599F8.quest_subtitle: "大盘宴席"
+	quest.0B26877DF47599F8.title: "炸春卷"
+	quest.0B39841CFAB35019.quest_desc: ["收集 1 份&6黄金烤串&r，放在背包中即可完成；不消耗物品。"]
+	quest.0B39841CFAB35019.quest_subtitle: "风味烤串"
+	quest.0B39841CFAB35019.title: "黄金烤串"
+	quest.0BB258A5EEC0E971.quest_desc: ["收集 1 份&6茶叶蛋&r，放在背包中即可完成；不消耗物品。"]
+	quest.0BB258A5EEC0E971.quest_subtitle: "基础熟食"
+	quest.0BB258A5EEC0E971.title: "茶叶蛋"
+	quest.0BE41F126AE63C03.quest_desc: ["收集 1 份&6麻婆豆腐盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.0BE41F126AE63C03.quest_subtitle: "米面主食"
+	quest.0BE41F126AE63C03.title: "麻婆豆腐盖饭"
+	quest.0C442D4053C3E7E2.quest_desc: ["收集 1 份&6扬州炒饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.0C442D4053C3E7E2.quest_subtitle: "米面主食"
+	quest.0C442D4053C3E7E2.title: "扬州炒饭"
+	quest.0C49CB914D880470.quest_desc: ["收集 1 份&6诡异沙拉&r，放在背包中即可完成；不消耗物品。"]
+	quest.0C49CB914D880470.quest_subtitle: "凉菜配食"
+	quest.0C49CB914D880470.title: "诡异沙拉"
+	quest.0C61DFC62CCD3DCF.quest_desc: [
+		"收集 1 份&6沙漠风味刺身&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.0C61DFC62CCD3DCF.quest_subtitle: "大盘宴席"
+	quest.0C61DFC62CCD3DCF.title: "沙漠风味刺身"
+	quest.0C7BE8875FDCE76F.quest_desc: ["收集 1 份&6豆汁儿&r，放在背包中即可完成；不消耗物品。"]
+	quest.0C7BE8875FDCE76F.quest_subtitle: "茶饮奶茶"
+	quest.0C7BE8875FDCE76F.title: "豆汁儿"
+	quest.0D22E4EFE8B3FAFF.quest_desc: [
+		"收集 1 份&6浆果拼盘&r，放在背包中即可完成；不消耗物品。"
+		"这里收集整盘成品，与单份食物分别记录。"
+	]
+	quest.0D22E4EFE8B3FAFF.quest_subtitle: "拼盘与整盘点心"
+	quest.0D22E4EFE8B3FAFF.title: "浆果拼盘"
+	quest.0D25D655D213E518.quest_desc: [
+		"&6瑞典奥胡斯 · 冬小麦伏特加&r"
+		"绝对伏特加（Absolut Vodka）来自瑞典奥胡斯，以冬小麦和当地水源为原料。品牌的酿造传统与拉尔斯·奥尔松·史密斯在 1879 年推广的连续蒸馏工艺相联系。"
+		""
+		"连续蒸馏强调对蒸馏过程的持续控制，以获得稳定的酒液。原味伏特加与后来加入水果等风味的产品应分开理解：同一个品牌下，也可以有不同的原料表达与调味方式。"
+	]
+	quest.0D25D655D213E518.quest_subtitle: "世界名酒"
+	quest.0D25D655D213E518.title: "绝对伏特加"
+	quest.0D5BD3E4131FDAB1.quest_desc: ["收集 1 份&6西红柿鸡蛋拌面&r，放在背包中即可完成；不消耗物品。"]
+	quest.0D5BD3E4131FDAB1.quest_subtitle: "米面主食"
+	quest.0D5BD3E4131FDAB1.title: "西红柿鸡蛋拌面"
+	quest.0DA2A77CF2674DE2.quest_desc: ["收集 1 份&6熟粽子&r，放在背包中即可完成；不消耗物品。"]
+	quest.0DA2A77CF2674DE2.quest_subtitle: "面点小吃"
+	quest.0DA2A77CF2674DE2.title: "熟粽子"
+	quest.0DBCB8919FFAD9E2.quest_desc: ["收集 1 份&6碧螺春&r，放在背包中即可完成；不消耗物品。"]
+	quest.0DBCB8919FFAD9E2.quest_subtitle: "茶饮奶茶"
+	quest.0DBCB8919FFAD9E2.title: "碧螺春"
+	quest.0DC58BCE1DFA9C1A.quest_desc: ["收集 1 份&6熟羊排&r，放在背包中即可完成；不消耗物品。"]
+	quest.0DC58BCE1DFA9C1A.quest_subtitle: "基础熟食"
+	quest.0DC58BCE1DFA9C1A.title: "熟羊排"
+	quest.0E1F396D0E590C00.quest_desc: [
+		"&6碳酸饮料 · 焦糖色与复合香气&r"
+		"可乐是一类具有复合香气、酸甜口感和碳酸气泡的软饮，而不只是一家公司的商标。著名的可口可乐诞生于 1886 年的美国亚特兰大，是这一饮料类别中很有代表性的品牌。"
+		""
+		"可乐在调饮中既提供甜度和酸度，也带来自己的香气与颜色，例如长岛冰茶就会用到它。可乐本身属于软饮，把它加入鸡尾酒后，才需要根据整杯配方理解其酒精含量。"
+	]
+	quest.0E1F396D0E590C00.quest_subtitle: "清凉饮品"
+	quest.0E1F396D0E590C00.title: "可乐"
+	quest.0E5592C62994CA9D.quest_desc: [
+		"&6伏特加 · 斯米诺 No. 21&r"
+		"斯米诺红牌通常指 Smirnoff No. 21，红色标签是它的辨识标志。品牌将三次蒸馏、十次过滤作为这款经典伏特加的工艺特点，目标是形成较为干净、中性的基酒风格。"
+		""
+		"伏特加在鸡尾酒里常承担酒体骨架，让果汁、柑橘或香料成为前景。‘红牌’说的是产品标识，并不表示酒液呈红色，也不意味着它带有红色水果的味道。"
+	]
+	quest.0E5592C62994CA9D.quest_subtitle: "世界名酒"
+	quest.0E5592C62994CA9D.title: "斯米诺红牌伏特加"
+	quest.0E8F8C4139E5BAD9.quest_desc: ["收集 1 份&6龙息紫颂汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.0E8F8C4139E5BAD9.quest_subtitle: "汤羹炖煮"
+	quest.0E8F8C4139E5BAD9.title: "龙息紫颂汤"
+	quest.0EA020DE4B52FB37.quest_desc: ["收集 1 份&6岩浆膏炒肉盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.0EA020DE4B52FB37.quest_subtitle: "米面主食"
+	quest.0EA020DE4B52FB37.title: "岩浆膏炒肉盖饭"
+	quest.0EBF14072220B159.quest_desc: ["收集 1 份&6青椒炒肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.0EBF14072220B159.quest_subtitle: "风味热菜"
+	quest.0EBF14072220B159.title: "青椒炒肉"
+	quest.0F4DB8F7DF8F82C8.quest_desc: [
+		"&6葱属亲戚聚会，有的进炒锅，有的进花园。&r"
+		""
+		"Allium 是葱属，既有洋葱、大蒜这样的厨房熟面孔，也有花球漂亮的观赏成员。三份淡紫色系原料把花园主题搬进酒杯，还附送经验汲取，赏花与长见识这下真成了一件事。"
+		""
+		"&7本来只想来点花香，结果知识以经验球的形式向我奔来。&r"
+	]
+	quest.0F4DB8F7DF8F82C8.quest_subtitle: "调制鸡尾酒"
+	quest.0F4DB8F7DF8F82C8.title: "绒球葱花园"
+	quest.0FCD1050664D2F13.quest_desc: ["收集 1 份&6冷切火腿片&r，放在背包中即可完成；不消耗物品。"]
+	quest.0FCD1050664D2F13.quest_subtitle: "凉菜配食"
+	quest.0FCD1050664D2F13.title: "冷切火腿片"
+	quest.0FE0D7B4EF6F500B.quest_desc: [
+		"&6苹果西打 · 果汁发酵的另一条路线&r"
+		"诗庄堡（Strongbow）属于苹果西打，也常译作苹果酒。它的核心是苹果汁发酵，与用麦芽酿造的啤酒，以及把发酵酒再次蒸馏得到的烈酒，属于不同的制作路线。"
+		""
+		"气泡、果香与甜度是认识西打时常用的线索，但不同产品可以有不同的干甜程度。‘苹果酒’也不是统一的味道说明：是否保留较多甜味、有没有气泡，都要看具体酒款。"
+	]
+	quest.0FE0D7B4EF6F500B.quest_subtitle: "世界名酒"
+	quest.0FE0D7B4EF6F500B.title: "诗庄堡"
+	quest.0FF17D9CEE16B81D.quest_desc: ["收集 1 份&6酸菜鱼&r，放在背包中即可完成；不消耗物品。"]
+	quest.0FF17D9CEE16B81D.quest_subtitle: "风味热菜"
+	quest.0FF17D9CEE16B81D.title: "酸菜鱼"
+	quest.10E3314F50AC307A.quest_desc: [
+		"收集 1 份&6麻辣兔头&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.10E3314F50AC307A.quest_subtitle: "大盘宴席"
+	quest.10E3314F50AC307A.title: "麻辣兔头"
+	quest.112688671A3C4977.quest_desc: [
+		"收集 1 份&6苔原风味刺身&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.112688671A3C4977.quest_subtitle: "大盘宴席"
+	quest.112688671A3C4977.title: "苔原风味刺身"
+	quest.11775AF6B9CC94E4.quest_desc: ["收集 1 份&6鱼香肉丝&r，放在背包中即可完成；不消耗物品。"]
+	quest.11775AF6B9CC94E4.quest_subtitle: "风味热菜"
+	quest.11775AF6B9CC94E4.title: "鱼香肉丝"
+	quest.1192E1AD9668CBB5.quest_desc: ["收集 1 份&6大盘鸡&r，放在背包中即可完成；不消耗物品。"]
+	quest.1192E1AD9668CBB5.quest_subtitle: "风味热菜"
+	quest.1192E1AD9668CBB5.title: "大盘鸡"
+	quest.11E7B69FDC49D34A.quest_desc: ["收集 1 份&6疣猪兽獠牙焖肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.11E7B69FDC49D34A.quest_subtitle: "风味热菜"
+	quest.11E7B69FDC49D34A.title: "疣猪兽獠牙焖肉"
+	quest.125E27E7C7122D37.quest_desc: [
+		"&6日本 · 米、米曲与清酒&r"
+		"獺祭（Dassai）以米酿清酒闻名。清酒酿造中，米曲把米中的淀粉转成糖，酵母再把糖转成酒精；它依靠发酵成酒，并不经过威士忌或伏特加那样的蒸馏过程。"
+		""
+		"獺祭酒款上常见的 23、39、45，对应精米步合，也就是米粒外层被磨去后所保留的重量比例。例如 23 表示保留原米约 23% 的重量，并非酒精度 23%，也不是只磨掉了 23%。"
+	]
+	quest.125E27E7C7122D37.quest_subtitle: "世界名酒"
+	quest.125E27E7C7122D37.title: "獺祭"
+	quest.1334108B42BC806B.quest_desc: ["收集 1 份&6岩浆膏浓汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.1334108B42BC806B.quest_subtitle: "汤羹炖煮"
+	quest.1334108B42BC806B.title: "岩浆膏浓汤"
+	quest.134934F0C9304DDC.quest_desc: ["收集 1 份&6烤丸子串&r，放在背包中即可完成；不消耗物品。"]
+	quest.134934F0C9304DDC.quest_subtitle: "炭火烤串"
+	quest.134934F0C9304DDC.title: "烤丸子串"
+	quest.1372228963B5749C.quest_desc: ["收集 1 份&6皮蛋&r，放在背包中即可完成；不消耗物品。"]
+	quest.1372228963B5749C.quest_subtitle: "凉菜配食"
+	quest.1372228963B5749C.title: "皮蛋"
+	quest.13B0203F5EC27DFB.quest_desc: ["收集 1 份&6烤鸡皮串&r，放在背包中即可完成；不消耗物品。"]
+	quest.13B0203F5EC27DFB.quest_subtitle: "炭火烤串"
+	quest.13B0203F5EC27DFB.title: "烤鸡皮串"
+	quest.13FD30C2D454F51A.quest_desc: ["收集 1 份&6龙息乱烩&r，放在背包中即可完成；不消耗物品。"]
+	quest.13FD30C2D454F51A.quest_subtitle: "风味热菜"
+	quest.13FD30C2D454F51A.title: "龙息乱烩"
+	quest.146E71BD3294A318.quest_desc: [
+		"&6Around the World · 薄荷与热带果香&r"
+		"现实中有一种名为 Around the World 的鸡尾酒，使用金酒、绿色薄荷利口酒与菠萝汁。杜松草本、薄荷清香和热带水果的酸甜，是这套配方的风味组合。"
+		""
+		"这个名字也可能被不同酒吧用于自己的创作，并不能保证全球只有一种配方。本模组的调制使用了游戏化的材料组合，因此这里介绍的是一种现实同名配方，而不是把游戏材料逐项翻译成现实酒谱。"
+	]
+	quest.146E71BD3294A318.quest_subtitle: "调制鸡尾酒"
+	quest.146E71BD3294A318.title: "环游世界"
+	quest.1499E632A965B757.quest_desc: ["收集 1 份&6水煎包&r，放在背包中即可完成；不消耗物品。"]
+	quest.1499E632A965B757.quest_subtitle: "面点小吃"
+	quest.1499E632A965B757.title: "水煎包"
+	quest.14FF95EB6B4BBE55.quest_desc: [
+		"&6红皇后驾到，杯中这场登基仪式由浆果与红石联合赞助。&r"
+		""
+		"品酒时说的‘酒体’，指酒液在口中的轻重与厚薄感；酒精、糖分等都会参与塑造它。先看颜色，再尝质感，才能知道这位皇后是轻盈出场，还是自带整座王座。"
+		""
+		"&7别人给女王献花，红石玩家先问：陛下需要自动化吗？&r"
+	]
+	quest.14FF95EB6B4BBE55.quest_subtitle: "酿造酒饮"
+	quest.14FF95EB6B4BBE55.title: "红皇后"
+	quest.1501A39765A10F7C.quest_desc: [
+		"&6葡萄冻得瑟瑟发抖，酿酒师看得两眼放光。&r"
+		""
+		"冰葡萄酒的诀窍是把自然冻住的葡萄趁冻压榨：部分水分以冰的形式留下，流出的葡萄汁便更浓缩。糖分、酸度与香气一起集中，甜得有内容，酸得也有底气。"
+		""
+		"&7这叫浓缩精华。葡萄：这个冬天的工伤算谁的？&r"
+	]
+	quest.1501A39765A10F7C.quest_subtitle: "酿造酒饮"
+	quest.1501A39765A10F7C.title: "冰葡萄酒"
+	quest.1541E51CD3F899E0.quest_desc: ["收集 1 份&6填馅潜影贝&r，放在背包中即可完成；不消耗物品。"]
+	quest.1541E51CD3F899E0.quest_subtitle: "风味热菜"
+	quest.1541E51CD3F899E0.title: "填馅潜影贝"
+	quest.159B36A0E44C1A68.quest_desc: ["收集 1 份&6炒末影螨肉盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.159B36A0E44C1A68.quest_subtitle: "米面主食"
+	quest.159B36A0E44C1A68.title: "炒末影螨肉盖饭"
+	quest.1638B0771ADD0F44.quest_desc: ["收集 1 份&6红烧牛肉盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.1638B0771ADD0F44.quest_subtitle: "米面主食"
+	quest.1638B0771ADD0F44.title: "红烧牛肉盖饭"
+	quest.16535E6D1014EF59.quest_desc: ["收集 1 份&6熟竹筒饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.16535E6D1014EF59.quest_subtitle: "米面主食"
+	quest.16535E6D1014EF59.title: "熟竹筒饭"
+	quest.16C11CB15ED47A8A.quest_desc: [
+		"收集 1 份&6虎皮青椒酿肉&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.16C11CB15ED47A8A.quest_subtitle: "大盘宴席"
+	quest.16C11CB15ED47A8A.title: "虎皮青椒酿肉"
+	quest.16C31DF4F5E057FB.quest_desc: [
+		"收集 1 份&6末地沙拉&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.16C31DF4F5E057FB.quest_subtitle: "大盘宴席"
+	quest.16C31DF4F5E057FB.title: "末地沙拉"
+	quest.17012D34D876260B.quest_desc: ["收集 1 份&6大骨汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.17012D34D876260B.quest_subtitle: "汤羹炖煮"
+	quest.17012D34D876260B.title: "大骨汤"
+	quest.171C284B2B7CD739.quest_desc: [
+		"收集 1 份&6椒麻鸡&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.171C284B2B7CD739.quest_subtitle: "大盘宴席"
+	quest.171C284B2B7CD739.title: "椒麻鸡"
+	quest.1746ABD0F3498470.quest_desc: ["收集 1 份&6薄荷酱汁潜影贝质&r，放在背包中即可完成；不消耗物品。"]
+	quest.1746ABD0F3498470.quest_subtitle: "风味热菜"
+	quest.1746ABD0F3498470.title: "薄荷酱汁潜影贝质"
+	quest.1773B2F4775BA41D.quest_desc: ["收集 1 份&6咸鸭蛋&r，放在背包中即可完成；不消耗物品。"]
+	quest.1773B2F4775BA41D.quest_subtitle: "凉菜配食"
+	quest.1773B2F4775BA41D.title: "咸鸭蛋"
+	quest.184771CDF6A556B4.quest_desc: ["收集 1 份&6“普通”烤串&r，放在背包中即可完成；不消耗物品。"]
+	quest.184771CDF6A556B4.quest_subtitle: "炭火烤串"
+	quest.184771CDF6A556B4.title: "“普通”烤串"
+	quest.1906CA0D3E4C1DB1.quest_desc: ["收集 1 份&6灵魂浓汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.1906CA0D3E4C1DB1.quest_subtitle: "汤羹炖煮"
+	quest.1906CA0D3E4C1DB1.title: "灵魂浓汤"
+	quest.191A29E06455F2A9.quest_desc: ["收集 1 份&6谜之茶&r，放在背包中即可完成；不消耗物品。"]
+	quest.191A29E06455F2A9.quest_subtitle: "茶饮奶茶"
+	quest.191A29E06455F2A9.title: "谜之茶"
+	quest.1927BE7B8C89C74C.quest_desc: ["收集 1 份&6烤疣猪火腿&r，放在背包中即可完成；不消耗物品。"]
+	quest.1927BE7B8C89C74C.quest_subtitle: "基础熟食"
+	quest.1927BE7B8C89C74C.title: "烤疣猪火腿"
+	quest.19D1403AE3B1C697.quest_desc: ["收集 1 份&6烤红薯&r，放在背包中即可完成；不消耗物品。"]
+	quest.19D1403AE3B1C697.quest_subtitle: "烤物小食"
+	quest.19D1403AE3B1C697.title: "烤红薯"
+	quest.1A053B0234EA7A03.quest_desc: ["收集 1 份&6土豆炖牛肉（烟火版）&r，放在背包中即可完成；不消耗物品。"]
+	quest.1A053B0234EA7A03.quest_subtitle: "汤羹炖煮"
+	quest.1A053B0234EA7A03.title: "土豆炖牛肉（烟火版）"
+	quest.1A4AEC0A257BD44A.quest_desc: [
+		"收集 1 份&6棕蘑菇瓦罐汤&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.1A4AEC0A257BD44A.quest_subtitle: "大盘宴席"
+	quest.1A4AEC0A257BD44A.title: "棕蘑菇瓦罐汤"
+	quest.1AFE45E4AD76F49E.quest_desc: ["收集 1 份&6羊肉泡馍&r，放在背包中即可完成；不消耗物品。"]
+	quest.1AFE45E4AD76F49E.quest_subtitle: "汤羹炖煮"
+	quest.1AFE45E4AD76F49E.title: "羊肉泡馍"
+	quest.1B11DBCF31229641.quest_desc: ["收集 1 份&6饺子&r，放在背包中即可完成；不消耗物品。"]
+	quest.1B11DBCF31229641.quest_subtitle: "面点小吃"
+	quest.1B11DBCF31229641.title: "饺子"
+	quest.1B1788215917A4BC.quest_desc: [
+		"&6美国旧金山 · SKYY 伏特加&r"
+		"SKYY 于 1992 年诞生于美国旧金山，中文常称‘深蓝伏特加’。醒目的钴蓝色酒瓶是它的视觉标志，名称和包装很容易让人先记住蓝色，再记住伏特加这个类别。"
+		""
+		"蓝色瓶身并不代表酒液是蓝色，也不能据此推断它具有蓝莓风味。作为伏特加品牌，它常出现在以果汁或其他调味材料构成的鸡尾酒中；包装色彩与杯中的实际风味是两回事。"
+	]
+	quest.1B1788215917A4BC.quest_subtitle: "世界名酒"
+	quest.1B1788215917A4BC.title: "深蓝伏特加"
+	quest.1BC78E9EBC2A7BD1.quest_desc: ["收集 1 份&6岩浆膏炒肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.1BC78E9EBC2A7BD1.quest_subtitle: "风味热菜"
+	quest.1BC78E9EBC2A7BD1.title: "岩浆膏炒肉"
+	quest.1C7591EFAAE04CDB.quest_desc: [
+		"&6Tonic Water · 带微苦的气泡软饮&r"
+		"汤力水是含气的调和饮料，标志性的微苦来自奎宁，许多产品还含糖和植物香料。它自身就是一款有明确味道的软饮，而不是给酒增加气泡的无味水。"
+		""
+		"金汤力利用的正是这种苦甜与金酒植物香气的组合。把汤力水和普通苏打水分清，就能理解为什么看起来同样透明、有气泡的调和饮料，放进杯中会得到不同的风味。"
+	]
+	quest.1C7591EFAAE04CDB.quest_subtitle: "清凉饮品"
+	quest.1C7591EFAAE04CDB.title: "汤力水"
+	quest.1C8BD16D03149173.quest_desc: [
+		"收集 1 份&6黄鱼炖豆腐&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.1C8BD16D03149173.quest_subtitle: "大盘宴席"
+	quest.1C8BD16D03149173.title: "黄鱼炖豆腐"
+	quest.1CB577AC1CD4481A.quest_desc: ["收集 1 份&6灵魂椒炒肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.1CB577AC1CD4481A.quest_subtitle: "风味热菜"
+	quest.1CB577AC1CD4481A.title: "灵魂椒炒肉"
+	quest.1CC5BACAAF0F1188.quest_desc: [
+		"&6趣味零食 · 名字与游戏配方的错位&r"
+		"这份‘妙脆角’是模组中的趣味点心，提示语写着‘何意味，海鲜味’。在当前版本的游戏配方里，它由曲奇与一圈金粒合成；海鲜风味的台词和金色材料，共同构成了这个食物彩蛋。"
+		""
+		"它使用了熟悉的零食叫法，却不意味着游戏配方可以说明现实同名商品的原料或生产工艺。这里的‘脆角’适合当作模组创作来认识：名字唤起零食印象，配方与效果则服务于游戏趣味。"
+	]
+	quest.1CC5BACAAF0F1188.quest_subtitle: "联动点心"
+	quest.1CC5BACAAF0F1188.title: "妙脆角"
+	quest.1CD9DCA804E9814F.quest_desc: [
+		"&6苏格兰 · 调和威士忌&r"
+		"尊尼获加（Johnnie Walker）以调和苏格兰威士忌闻名。调和的重点，是将不同来源、不同风格的威士忌组合起来；常见的调和苏格兰威士忌同时包含麦芽威士忌与谷物威士忌。"
+		""
+		"红牌、黑牌等是品牌旗下不同产品，并非同一瓶酒的简单换色。这个任务只使用品牌名，因此不把某个酒款的年份、度数或烟熏强度套在整个品牌上。‘调和’本身就是一门塑造风格的技艺。"
+	]
+	quest.1CD9DCA804E9814F.quest_subtitle: "世界名酒"
+	quest.1CD9DCA804E9814F.title: "尊尼获加"
+	quest.1D0F2D08FDE60A5A.quest_desc: ["收集 1 份&6恶魂烤串&r，放在背包中即可完成；不消耗物品。"]
+	quest.1D0F2D08FDE60A5A.quest_subtitle: "风味烤串"
+	quest.1D0F2D08FDE60A5A.title: "恶魂烤串"
+	quest.1D5B32DEF1CFDFA4.quest_desc: [
+		"收集 1 份&6西瓜拼盘&r，放在背包中即可完成；不消耗物品。"
+		"这里收集整盘成品，与单份食物分别记录。"
+	]
+	quest.1D5B32DEF1CFDFA4.quest_subtitle: "拼盘与整盘点心"
+	quest.1D5B32DEF1CFDFA4.title: "西瓜拼盘"
+	quest.1E0C26BE445A9C5F.quest_desc: [
+		"收集 1 份&6红烧排骨&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.1E0C26BE445A9C5F.quest_subtitle: "大盘宴席"
+	quest.1E0C26BE445A9C5F.title: "红烧排骨"
+	quest.1F0FE7C2612773BE.quest_desc: [
+		"收集 1 份&6谜之炒菜&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.1F0FE7C2612773BE.quest_subtitle: "大盘宴席"
+	quest.1F0FE7C2612773BE.title: "谜之炒菜"
+	quest.207F977759C24C41.quest_desc: ["收集 1 份&6海鲜味噌汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.207F977759C24C41.quest_subtitle: "汤羹炖煮"
+	quest.207F977759C24C41.title: "海鲜味噌汤"
+	quest.20BBED623E7EACFC.quest_desc: ["收集 1 份&6灵魂炒肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.20BBED623E7EACFC.quest_subtitle: "风味热菜"
+	quest.20BBED623E7EACFC.title: "灵魂炒肉"
+	quest.21346BBFAA162939.quest_desc: ["收集 1 份&6小炒黄牛肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.21346BBFAA162939.quest_subtitle: "风味热菜"
+	quest.21346BBFAA162939.title: "小炒黄牛肉"
+	quest.2173A8F39E8120B9.quest_desc: ["收集 1 份&6虚空茶&r，放在背包中即可完成；不消耗物品。"]
+	quest.2173A8F39E8120B9.quest_subtitle: "茶饮奶茶"
+	quest.2173A8F39E8120B9.title: "虚空茶"
+	quest.217ED9D859AABD76.quest_desc: [
+		"&6酒单翻到这一页，吧台突然有了海军军备展的气氛。&r"
+		""
+		"深水炸弹的招牌画面，是盛着烈酒的小杯沉入盛着啤酒的大杯，让两种酒在杯中相遇。‘投弹’的戏剧性让名字格外好记，基酒的风味与啤酒的麦香则组成了它的内容。"
+		""
+		"&7舰长，雷达发现异常：目标位于三号桌，坐标是一只酒杯。&r"
+	]
+	quest.217ED9D859AABD76.quest_subtitle: "调制鸡尾酒"
+	quest.217ED9D859AABD76.title: "深水炸弹"
+	quest.21C92EDDD0956DB9.quest_desc: [
+		"收集 1 份&6龙蛋羹&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.21C92EDDD0956DB9.quest_subtitle: "大盘宴席"
+	quest.21C92EDDD0956DB9.title: "龙蛋羹"
+	quest.22158C9E6547D6DB.quest_desc: ["收集 1 份&6野蛮烤肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.22158C9E6547D6DB.quest_subtitle: "风味热菜"
+	quest.22158C9E6547D6DB.title: "野蛮烤肉"
+	quest.22278E42FB67CAFD.quest_desc: ["收集 1 份&6红烧鸡翅&r，放在背包中即可完成；不消耗物品。"]
+	quest.22278E42FB67CAFD.quest_subtitle: "风味热菜"
+	quest.22278E42FB67CAFD.title: "红烧鸡翅"
+	quest.233EFAAC4F1FBDC6.quest_desc: ["收集 1 份&6冰冻馒头&r，放在背包中即可完成；不消耗物品。"]
+	quest.233EFAAC4F1FBDC6.quest_subtitle: "联动点心"
+	quest.233EFAAC4F1FBDC6.title: "冰冻馒头"
+	quest.235F58B65D829468.quest_desc: [
+		"收集 1 份&6拔丝土豆&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.235F58B65D829468.quest_subtitle: "大盘宴席"
+	quest.235F58B65D829468.title: "拔丝土豆"
+	quest.23B087BA3C24B11F.quest_desc: [
+		"森罗物语：下界的美食收藏，共 69 项，按食物类型分区排列。"
+		"每道菜收集 1 份，放在背包中即可检测；任务不消耗物品。"
+		"点击任务中的物品图标查看 JEI 配方。可摆放的大盘菜、拼盘、整盘点心和饮品也已收录。"
+		"同一道菜的不同品质、调味、剩余份数等状态均可识别；无需为每种状态重复收集。"
+		"分类：基础熟食、米面主食、面点小吃、风味热菜、凉菜配食、汤羹炖煮、风味烤串、大盘宴席、甜点小食。"
+		"本页作为菜单说明，可手动勾选；不影响任何菜品的收集。"
+	]
+	quest.23B087BA3C24B11F.quest_subtitle: "按分类收集本附属的美食"
+	quest.23B087BA3C24B11F.title: "本章菜单 · 69 道"
+	quest.23DB297CC153F862.quest_desc: ["收集 1 份&6烈焰浓汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.23DB297CC153F862.quest_subtitle: "汤羹炖煮"
+	quest.23DB297CC153F862.title: "烈焰浓汤"
+	quest.245E56425A19CCE9.quest_desc: ["收集 1 份&6烤鱼串&r，放在背包中即可完成；不消耗物品。"]
+	quest.245E56425A19CCE9.quest_subtitle: "炭火烤串"
+	quest.245E56425A19CCE9.title: "烤鱼串"
+	quest.25564AEF547CFD88.quest_desc: ["收集 1 份&6羊肉抓饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.25564AEF547CFD88.quest_subtitle: "米面主食"
+	quest.25564AEF547CFD88.title: "羊肉抓饭"
+	quest.25BB25A9C4C2FFB8.quest_desc: ["收集 1 份&6末影龙茶&r，放在背包中即可完成；不消耗物品。"]
+	quest.25BB25A9C4C2FFB8.quest_subtitle: "茶饮奶茶"
+	quest.25BB25A9C4C2FFB8.title: "末影龙茶"
+	quest.260A37CF9E1F1B96.quest_desc: [
+		"&6Long Island Iced Tea · 名字有茶，配方未必有茶&r"
+		"长岛冰茶的经典配方把伏特加、龙舌兰酒、白朗姆、金酒和橙味利口酒组合起来，再加入柠檬汁、糖浆与可乐。国际调酒师协会列出的配方里，并没有真正的茶。"
+		""
+		"‘冰茶’这个名字与它类似茶汤的外观有关。它是认识调酒名称的好例子：名字可能描绘颜色或联想，并不直接列出原料；多种基酒混合后，也不能仅凭甜味与颜色判断浓度。"
+	]
+	quest.260A37CF9E1F1B96.quest_subtitle: "调制鸡尾酒"
+	quest.260A37CF9E1F1B96.title: "长岛冰茶"
+	quest.2616F14704D100DE.quest_desc: [
+		"收集 1 份&6末地风味刺身&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.2616F14704D100DE.quest_subtitle: "大盘宴席"
+	quest.2616F14704D100DE.title: "末地风味刺身"
+	quest.26794065EBC5D64A.quest_desc: ["收集 1 份&6皮蛋瘦肉粥&r，放在背包中即可完成；不消耗物品。"]
+	quest.26794065EBC5D64A.quest_subtitle: "米面主食"
+	quest.26794065EBC5D64A.title: "皮蛋瘦肉粥"
+	quest.26EA4B9CF692B08E.quest_desc: ["收集 1 份&6绯红菌岩浆膏炖肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.26EA4B9CF692B08E.quest_subtitle: "汤羹炖煮"
+	quest.26EA4B9CF692B08E.title: "绯红菌岩浆膏炖肉"
+	quest.27A5026F31280D50.quest_desc: ["收集 1 份&6烤馒头片串&r，放在背包中即可完成；不消耗物品。"]
+	quest.27A5026F31280D50.quest_subtitle: "炭火烤串"
+	quest.27A5026F31280D50.title: "烤馒头片串"
+	quest.27FEB7511A302DD0.quest_desc: ["收集 1 份&6烤末影螨肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.27FEB7511A302DD0.quest_subtitle: "基础熟食"
+	quest.27FEB7511A302DD0.title: "烤末影螨肉"
+	quest.2877B9876BC65905.quest_desc: [
+		"&6酒名刚报出来，广场舞的前奏已经在脑内自动播放。&r"
+		""
+		"奢香夫人也是历史上明初杰出的彝族女性首领，她主持开辟‘龙场九驿’，让西南交通与往来更畅通。一杯酒顺手把历史课和点歌台都承包了，这排面确实配得上金葡萄与金粒。"
+		""
+		"&7喝的是酒，脑内跑的是凤凰传奇演唱会。&r"
+	]
+	quest.2877B9876BC65905.quest_subtitle: "酿造酒饮"
+	quest.2877B9876BC65905.title: "奢香夫人"
+	quest.28C3AA78B8DF5D18.quest_desc: ["收集 1 份&6竹筒蒸蛋&r，放在背包中即可完成；不消耗物品。"]
+	quest.28C3AA78B8DF5D18.quest_subtitle: "风味热菜"
+	quest.28C3AA78B8DF5D18.title: "竹筒蒸蛋"
+	quest.29890F03F1082D92.quest_desc: ["收集 1 份&6星之炖肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.29890F03F1082D92.quest_subtitle: "汤羹炖煮"
+	quest.29890F03F1082D92.title: "星之炖肉"
+	quest.29995AAB87C4BFAE.quest_desc: ["收集 1 份&6红宝石牛排&r，放在背包中即可完成；不消耗物品。"]
+	quest.29995AAB87C4BFAE.quest_subtitle: "风味热菜"
+	quest.29995AAB87C4BFAE.title: "红宝石牛排"
+	quest.29B7857E29003EB6.quest_desc: [
+		"收集 1 份&6黏液饭&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.29B7857E29003EB6.quest_subtitle: "大盘宴席"
+	quest.29B7857E29003EB6.title: "黏液饭"
+	quest.29D5D5BD365EACC5.quest_desc: [
+		"收集 1 份&6水晶羊排&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.29D5D5BD365EACC5.quest_subtitle: "大盘宴席"
+	quest.29D5D5BD365EACC5.title: "水晶羊排"
+	quest.2A62D8C56935FC5A.quest_desc: [
+		"收集 1 份&6四喜丸子汤&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.2A62D8C56935FC5A.quest_subtitle: "大盘宴席"
+	quest.2A62D8C56935FC5A.title: "四喜丸子汤"
+	quest.2A67A0A51F19F0BC.quest_desc: [
+		"&6波兰 · 高度精馏酒精&r"
+		"‘生命之水 96’通常对应波兰的 Spirytus Rektyfikowany，名字中的 Rektyfikowany 指精馏。这里的 96 指约 96%vol 的酒精体积分数，不能套用普通瓶装伏特加的浓度来理解。"
+		""
+		"这类中性精馏酒可作为制作果味浸泡酒、草本利口酒或某些烘焙食品的原料。它的辨识重点是高度浓缩的酒精，而不是独特的果香；游戏里的饮用表现不代表现实中的直接饮用方式。"
+	]
+	quest.2A67A0A51F19F0BC.quest_subtitle: "世界名酒"
+	quest.2A67A0A51F19F0BC.title: "生命之水96"
+	quest.2AA2FC479FE619EE.quest_desc: ["收集 1 份&6螺蛳粉&r，放在背包中即可完成；不消耗物品。"]
+	quest.2AA2FC479FE619EE.quest_subtitle: "米面主食"
+	quest.2AA2FC479FE619EE.title: "螺蛳粉"
+	quest.2B1613B9DF1E5814.quest_desc: ["收集 1 份&6回魂饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.2B1613B9DF1E5814.quest_subtitle: "米面主食"
+	quest.2B1613B9DF1E5814.title: "回魂饭"
+	quest.2B2769A4AC0BBBA0.quest_desc: ["收集 1 份&6酸菜牛肉面&r，放在背包中即可完成；不消耗物品。"]
+	quest.2B2769A4AC0BBBA0.quest_subtitle: "米面主食"
+	quest.2B2769A4AC0BBBA0.title: "酸菜牛肉面"
+	quest.2C01A9AC137A4755.quest_desc: ["收集 1 份&6干锅排骨&r，放在背包中即可完成；不消耗物品。"]
+	quest.2C01A9AC137A4755.quest_subtitle: "风味热菜"
+	quest.2C01A9AC137A4755.title: "干锅排骨"
+	quest.2C31B4696AA4DCD7.quest_desc: ["收集 1 份&6黑暗烧烤&r，放在背包中即可完成；不消耗物品。"]
+	quest.2C31B4696AA4DCD7.quest_subtitle: "炭火烤串"
+	quest.2C31B4696AA4DCD7.title: "黑暗烧烤"
+	quest.2C3A1946D336ABF5.quest_desc: [
+		"&6葡萄的就业方向：从水果摊一路卷进高脚杯。&r"
+		""
+		"酿酒的主力员工是酵母：它把葡萄汁里的糖转成酒精与二氧化碳。果皮则带来颜色、香气和单宁；单宁造成的收敛感，就是嘴里那点像喝浓茶似的涩。"
+		""
+		"&7你负责说‘这酒有层次’，酵母负责提交劳动成果。&r"
+	]
+	quest.2C3A1946D336ABF5.quest_subtitle: "酿造酒饮"
+	quest.2C3A1946D336ABF5.title: "葡萄酒"
+	quest.2D0418E4BBF9E84F.quest_desc: [
+		"收集 1 份&6末地猪儿虫刺身&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.2D0418E4BBF9E84F.quest_subtitle: "大盘宴席"
+	quest.2D0418E4BBF9E84F.title: "末地猪儿虫刺身"
+	quest.2D3704030E7AD6F1.quest_desc: ["收集 1 份&6云吞面&r，放在背包中即可完成；不消耗物品。"]
+	quest.2D3704030E7AD6F1.quest_subtitle: "米面主食"
+	quest.2D3704030E7AD6F1.title: "云吞面"
+	quest.2D9E3435E25AEBB6.quest_desc: [
+		"收集 1 份&6番茄拼盘&r，放在背包中即可完成；不消耗物品。"
+		"这里收集整盘成品，与单份食物分别记录。"
+	]
+	quest.2D9E3435E25AEBB6.quest_subtitle: "拼盘与整盘点心"
+	quest.2D9E3435E25AEBB6.title: "番茄拼盘"
+	quest.2DCFA9B510B665F7.quest_desc: [
+		"收集 1 份&6一盘青团&r，放在背包中即可完成；不消耗物品。"
+		"这里收集整盘成品，与单份食物分别记录。"
+	]
+	quest.2DCFA9B510B665F7.quest_subtitle: "拼盘与整盘点心"
+	quest.2DCFA9B510B665F7.title: "一盘青团"
+	quest.2DECC3DD6AED9854.quest_desc: ["收集 1 份&6紫颂花糕&r，放在背包中即可完成；不消耗物品。"]
+	quest.2DECC3DD6AED9854.quest_subtitle: "甜点小食"
+	quest.2DECC3DD6AED9854.title: "紫颂花糕"
+	quest.2E295804E25E464A.quest_desc: ["收集 1 份&6熟牛杂&r，放在背包中即可完成；不消耗物品。"]
+	quest.2E295804E25E464A.quest_subtitle: "基础熟食"
+	quest.2E295804E25E464A.title: "熟牛杂"
+	quest.2E521CE01517CD47.quest_desc: ["收集 1 份&6麦香乌龙茶&r，放在背包中即可完成；不消耗物品。"]
+	quest.2E521CE01517CD47.quest_subtitle: "茶饮奶茶"
+	quest.2E521CE01517CD47.title: "麦香乌龙茶"
+	quest.2E5261169FC3A017.quest_desc: ["收集 1 份&6羊肉烩面&r，放在背包中即可完成；不消耗物品。"]
+	quest.2E5261169FC3A017.quest_subtitle: "米面主食"
+	quest.2E5261169FC3A017.title: "羊肉烩面"
+	quest.2EDB8E1585E401AC.quest_desc: [
+		"收集 1 份&6金苹果拼盘&r，放在背包中即可完成；不消耗物品。"
+		"这里收集整盘成品，与单份食物分别记录。"
+	]
+	quest.2EDB8E1585E401AC.quest_subtitle: "拼盘与整盘点心"
+	quest.2EDB8E1585E401AC.title: "金苹果拼盘"
+	quest.2F047FA4CA5B65F7.quest_desc: [
+		"&6雪婆婆端出一杯酒，顺手把空调遥控器也接管了。&r"
+		""
+		"冰葡萄汁与冰块把寒地主题贯彻到底。品饮白葡萄酒时，适度冰镇能突出清爽感；温度太低，香气又容易躲起来。让杯子稍稍回温，慢慢闻到变化，也是喝酒的小乐趣。"
+		""
+		"&7婆婆说要冷静，于是连酒都进入了冷静期。&r"
+	]
+	quest.2F047FA4CA5B65F7.quest_subtitle: "酿造酒饮"
+	quest.2F047FA4CA5B65F7.title: "雪婆婆"
+	quest.2FAA97CB0F0C2081.quest_desc: ["收集 1 份&6炽足兽岩壳炒肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.2FAA97CB0F0C2081.quest_subtitle: "风味热菜"
+	quest.2FAA97CB0F0C2081.title: "炽足兽岩壳炒肉"
+	quest.2FE565D02A4ACF42.quest_desc: [
+		"&6佳丽私酿，听着像店长偷偷留下的隐藏菜单。&r"
+		""
+		"Carignan 指向佳丽酿这个红葡萄品种，单宁是它颇有存在感的一面。单宁像酒的骨架，果味则往骨架上添血肉；搭得好，喝起来才既有内容，又不至于只剩一嘴涩。"
+		""
+		"&7莓果与葡萄在桶里开小灶。什么私酿？这是店长严选。&r"
+	]
+	quest.2FE565D02A4ACF42.quest_subtitle: "酿造酒饮"
+	quest.2FE565D02A4ACF42.title: "佳丽私酿"
+	quest.30885ED95C152188.quest_desc: [
+		"森罗物语：末地的美食收藏，共 36 项，按食物类型分区排列。"
+		"每道菜收集 1 份，放在背包中即可检测；任务不消耗物品。"
+		"点击任务中的物品图标查看 JEI 配方。可摆放的大盘菜、拼盘、整盘点心和饮品也已收录。"
+		"同一道菜的不同品质、调味、剩余份数等状态均可识别；无需为每种状态重复收集。"
+		"分类：基础熟食、米面主食、风味热菜、汤羹炖煮、大盘宴席、甜点小食、茶饮奶茶。"
+		"本页作为菜单说明，可手动勾选；不影响任何菜品的收集。"
+	]
+	quest.30885ED95C152188.quest_subtitle: "按分类收集本附属的美食"
+	quest.30885ED95C152188.title: "本章菜单 · 36 道"
+	quest.309A5B6D8C887846.quest_desc: ["收集 1 份&6麻婆豆腐&r，放在背包中即可完成；不消耗物品。"]
+	quest.309A5B6D8C887846.quest_subtitle: "风味热菜"
+	quest.309A5B6D8C887846.title: "麻婆豆腐"
+	quest.3140D21EF11CDF04.quest_desc: [
+		"&6雷司令：名字像要发号施令，入口先让味蕾立正。&r"
+		""
+		"雷司令擅长保留鲜明酸度，常见苹果、桃子一类的果香。‘干白’里的‘干’说的是含糖较少；清晰的酸度配上果香，能把口感收拾得利落又精神。"
+		""
+		"&7它懂得酸，但从不阴阳怪气。&r"
+	]
+	quest.3140D21EF11CDF04.quest_subtitle: "酿造酒饮"
+	quest.3140D21EF11CDF04.title: "雷司令干白"
+	quest.32363E3CF516B631.quest_desc: ["收集 1 份&6煎蛋&r，放在背包中即可完成；不消耗物品。"]
+	quest.32363E3CF516B631.quest_subtitle: "基础熟食"
+	quest.32363E3CF516B631.title: "煎蛋"
+	quest.326FB0FFDEB8B3E5.quest_desc: ["收集 1 份&6鱼香肉丝盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.326FB0FFDEB8B3E5.quest_subtitle: "米面主食"
+	quest.326FB0FFDEB8B3E5.title: "鱼香肉丝盖饭"
+	quest.32C1C111DC64BEF8.quest_desc: ["收集 1 份&6番茄鸡蛋汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.32C1C111DC64BEF8.quest_subtitle: "汤羹炖煮"
+	quest.32C1C111DC64BEF8.title: "番茄鸡蛋汤"
+	quest.32C4A2EC5514B57D.quest_desc: ["收集 1 份&6麻辣抄手&r，放在背包中即可完成；不消耗物品。"]
+	quest.32C4A2EC5514B57D.quest_subtitle: "风味热菜"
+	quest.32C4A2EC5514B57D.title: "麻辣抄手"
+	quest.32CD518E3E905F6E.quest_desc: [
+		"收集 1 份&6仰望星空派&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.32CD518E3E905F6E.quest_subtitle: "大盘宴席"
+	quest.32CD518E3E905F6E.title: "仰望星空派"
+	quest.331BA0EAF1006A26.quest_desc: ["收集 1 份&6烤猪儿虫串&r，放在背包中即可完成；不消耗物品。"]
+	quest.331BA0EAF1006A26.quest_subtitle: "炭火烤串"
+	quest.331BA0EAF1006A26.title: "烤猪儿虫串"
+	quest.33777986D0FAD297.quest_desc: ["收集 1 份&6剧毒恶魂烤肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.33777986D0FAD297.quest_subtitle: "风味热菜"
+	quest.33777986D0FAD297.title: "剧毒恶魂烤肉"
+	quest.33D1FA6CB3E9EC00.quest_desc: ["收集 1 份&6末影薄荷茶&r，放在背包中即可完成；不消耗物品。"]
+	quest.33D1FA6CB3E9EC00.quest_subtitle: "茶饮奶茶"
+	quest.33D1FA6CB3E9EC00.title: "末影薄荷茶"
+	quest.341CEF531466D7A5.quest_desc: ["收集 1 份&6酸菜&r，放在背包中即可完成；不消耗物品。"]
+	quest.341CEF531466D7A5.quest_subtitle: "凉菜配食"
+	quest.341CEF531466D7A5.title: "酸菜"
+	quest.34683A5115DF6773.quest_desc: ["收集 1 份&6辣椒炒肉拌面&r，放在背包中即可完成；不消耗物品。"]
+	quest.34683A5115DF6773.quest_subtitle: "米面主食"
+	quest.34683A5115DF6773.title: "辣椒炒肉拌面"
+	quest.34828288BDAED109.quest_desc: [
+		"收集 1 份&6油炸猪儿虫&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.34828288BDAED109.quest_subtitle: "大盘宴席"
+	quest.34828288BDAED109.title: "油炸猪儿虫"
+	quest.34DBC5E0217D421B.quest_desc: ["收集 1 份&6煎龙蛋&r，放在背包中即可完成；不消耗物品。"]
+	quest.34DBC5E0217D421B.quest_subtitle: "风味热菜"
+	quest.34DBC5E0217D421B.title: "煎龙蛋"
+	quest.34F53B2FB3219AC3.quest_desc: ["收集 1 份&6萝卜羊肉汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.34F53B2FB3219AC3.quest_subtitle: "汤羹炖煮"
+	quest.34F53B2FB3219AC3.title: "萝卜羊肉汤"
+	quest.350C17D5CBE36C78.quest_desc: ["收集 1 份&6樱吹雪&r，放在背包中即可完成；不消耗物品。"]
+	quest.350C17D5CBE36C78.quest_subtitle: "茶饮奶茶"
+	quest.350C17D5CBE36C78.title: "樱吹雪"
+	quest.350F5B21492294E5.quest_desc: [
+		"收集 1 份&6灵魂羊排&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.350F5B21492294E5.quest_subtitle: "大盘宴席"
+	quest.350F5B21492294E5.title: "灵魂羊排"
+	quest.3585B2D0EE2283C9.quest_desc: [
+		"收集 1 份&6黑暗料理&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.3585B2D0EE2283C9.quest_subtitle: "大盘宴席"
+	quest.3585B2D0EE2283C9.title: "黑暗料理"
+	quest.35A12FA14F23CE8F.quest_desc: ["收集 1 份&6薄荷汤面&r，放在背包中即可完成；不消耗物品。"]
+	quest.35A12FA14F23CE8F.quest_subtitle: "米面主食"
+	quest.35A12FA14F23CE8F.title: "薄荷汤面"
+	quest.35B713E773A3F295.quest_desc: ["收集 1 份&6云南滇红&r，放在背包中即可完成；不消耗物品。"]
+	quest.35B713E773A3F295.quest_subtitle: "茶饮奶茶"
+	quest.35B713E773A3F295.title: "云南滇红"
+	quest.35FA4306C24C2A6D.quest_desc: ["收集 1 份&6紫颂花茶&r，放在背包中即可完成；不消耗物品。"]
+	quest.35FA4306C24C2A6D.quest_subtitle: "茶饮奶茶"
+	quest.35FA4306C24C2A6D.title: "紫颂花茶"
+	quest.368C4E44D16B5140.quest_desc: ["收集 1 份&6小炒黄牛肉盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.368C4E44D16B5140.quest_subtitle: "米面主食"
+	quest.368C4E44D16B5140.title: "小炒黄牛肉盖饭"
+	quest.369BD60DEAF95AF3.quest_desc: ["收集 1 份&6月饼&r，放在背包中即可完成；不消耗物品。"]
+	quest.369BD60DEAF95AF3.quest_subtitle: "甜点小食"
+	quest.369BD60DEAF95AF3.title: "月饼"
+	quest.373DB1E7DA3CB5D0.quest_desc: ["收集 1 份&6铁观音&r，放在背包中即可完成；不消耗物品。"]
+	quest.373DB1E7DA3CB5D0.quest_subtitle: "茶饮奶茶"
+	quest.373DB1E7DA3CB5D0.title: "铁观音"
+	quest.37416F2A09A2A09C.quest_desc: ["收集 1 份&6番茄炒蛋&r，放在背包中即可完成；不消耗物品。"]
+	quest.37416F2A09A2A09C.quest_subtitle: "风味热菜"
+	quest.37416F2A09A2A09C.title: "番茄炒蛋"
+	quest.37486F617C35ACFE.quest_desc: ["收集 1 份&6绯红沙拉&r，放在背包中即可完成；不消耗物品。"]
+	quest.37486F617C35ACFE.quest_subtitle: "凉菜配食"
+	quest.37486F617C35ACFE.title: "绯红沙拉"
+	quest.382BA16BF45C419D.quest_desc: ["收集 1 份&6星之恶魂意面&r，放在背包中即可完成；不消耗物品。"]
+	quest.382BA16BF45C419D.quest_subtitle: "米面主食"
+	quest.382BA16BF45C419D.title: "星之恶魂意面"
+	quest.387996A90878654D.quest_desc: ["收集 1 份&6黄金烤肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.387996A90878654D.quest_subtitle: "风味热菜"
+	quest.387996A90878654D.title: "黄金烤肉"
+	quest.389685730A80CE0F.quest_desc: ["收集 1 份&6糖拌番茄&r，放在背包中即可完成；不消耗物品。"]
+	quest.389685730A80CE0F.quest_subtitle: "凉拌小菜"
+	quest.389685730A80CE0F.title: "糖拌番茄"
+	quest.389862859556B3BD.quest_desc: ["收集 1 份&6烤牛肉串&r，放在背包中即可完成；不消耗物品。"]
+	quest.389862859556B3BD.quest_subtitle: "炭火烤串"
+	quest.389862859556B3BD.title: "烤牛肉串"
+	quest.38CB4B03CF8EC2E4.quest_desc: [
+		"&6调酒师递来一杯让人很难拒绝的提议。&r"
+		""
+		"教父常用威士忌与杏仁风味利口酒组合。威士忌的木香与酒体提供分量，利口酒的甜香把边缘磨圆；材料精简，却能把成熟、温润与一点威严装进同一只杯子。"
+		""
+		"&7家族事务稍后再谈，冰块先慢慢融。&r"
+	]
+	quest.38CB4B03CF8EC2E4.quest_subtitle: "调制鸡尾酒"
+	quest.38CB4B03CF8EC2E4.title: "教父"
+	quest.39060B4742EC46B7.quest_desc: ["收集 1 份&6重庆小面&r，放在背包中即可完成；不消耗物品。"]
+	quest.39060B4742EC46B7.quest_subtitle: "米面主食"
+	quest.39060B4742EC46B7.title: "重庆小面"
+	quest.3937059C0B88ECE9.quest_desc: [
+		"收集 1 份&6东坡肉&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.3937059C0B88ECE9.quest_subtitle: "大盘宴席"
+	quest.3937059C0B88ECE9.title: "东坡肉"
+	quest.3976BA6A1E2E5290.quest_desc: ["收集 1 份&6瓦罐奶茶&r，放在背包中即可完成；不消耗物品。"]
+	quest.3976BA6A1E2E5290.quest_subtitle: "茶饮奶茶"
+	quest.3976BA6A1E2E5290.title: "瓦罐奶茶"
+	quest.3B0C970D9CFF7F5C.quest_desc: [
+		"&6蜜蜂与葡萄园的联名款，双方都声称自己才是主创。&r"
+		""
+		"蜂蜜能带来花香、甜香，也提供可供酵母利用的糖。它与葡萄相遇，风味便多了一层暖甜的联想；酿造时糖分如何保留、果酸如何衬托，决定了这场联名能否甜得舒服。"
+		""
+		"&7蜜蜂负责采蜜，酵母负责加工，玩家负责说一句：这波供应链很完整。&r"
+	]
+	quest.3B0C970D9CFF7F5C.quest_subtitle: "酿造酒饮"
+	quest.3B0C970D9CFF7F5C.title: "蜂蜜葡萄酒"
+	quest.3C024C412489E4B1.quest_desc: ["收集 1 份&6剧毒浓汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.3C024C412489E4B1.quest_subtitle: "汤羹炖煮"
+	quest.3C024C412489E4B1.title: "剧毒浓汤"
+	quest.3C16EFD5B0CE2B28.quest_desc: ["收集 1 份&6绯红烤串&r，放在背包中即可完成；不消耗物品。"]
+	quest.3C16EFD5B0CE2B28.quest_subtitle: "风味烤串"
+	quest.3C16EFD5B0CE2B28.title: "绯红烤串"
+	quest.3C866361550971CC.quest_desc: [
+		"收集 1 份&6翻糖派&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.3C866361550971CC.quest_subtitle: "大盘宴席"
+	quest.3C866361550971CC.title: "翻糖派"
+	quest.3CE715F60F3F56FC.quest_desc: ["收集 1 份&6大盘鸡拌面&r，放在背包中即可完成；不消耗物品。"]
+	quest.3CE715F60F3F56FC.quest_subtitle: "米面主食"
+	quest.3CE715F60F3F56FC.title: "大盘鸡拌面"
+	quest.3D094435499DF7F7.quest_desc: ["收集 1 份&6烤煎蛋串&r，放在背包中即可完成；不消耗物品。"]
+	quest.3D094435499DF7F7.quest_subtitle: "炭火烤串"
+	quest.3D094435499DF7F7.title: "烤煎蛋串"
+	quest.3D9F1CB5B7FD5B4E.quest_desc: [
+		"收集 1 份&6辣子鸡&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.3D9F1CB5B7FD5B4E.quest_subtitle: "大盘宴席"
+	quest.3D9F1CB5B7FD5B4E.title: "辣子鸡"
+	quest.3E074523FD8390C6.quest_desc: ["收集 1 份&6牛皮糖&r，放在背包中即可完成；不消耗物品。"]
+	quest.3E074523FD8390C6.quest_subtitle: "甜点小食"
+	quest.3E074523FD8390C6.title: "牛皮糖"
+	quest.3E340DA16310C472.quest_desc: ["收集 1 份&6龙息跳跳糖&r，放在背包中即可完成；不消耗物品。"]
+	quest.3E340DA16310C472.quest_subtitle: "甜点小食"
+	quest.3E340DA16310C472.title: "龙息跳跳糖"
+	quest.3E471EE6F64ECC19.quest_desc: [
+		"收集 1 份&6红烧狮子头&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.3E471EE6F64ECC19.quest_subtitle: "大盘宴席"
+	quest.3E471EE6F64ECC19.title: "红烧狮子头"
+	quest.3E60E315F7E9B1DF.quest_desc: [
+		"收集 1 份&6凛冬羊排&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.3E60E315F7E9B1DF.quest_subtitle: "大盘宴席"
+	quest.3E60E315F7E9B1DF.title: "凛冬羊排"
+	quest.3E9790CBDB54EADD.quest_desc: [
+		"收集 1 份&6黄鱼汤&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.3E9790CBDB54EADD.quest_subtitle: "大盘宴席"
+	quest.3E9790CBDB54EADD.title: "黄鱼汤"
+	quest.3ED7F5D8E93E62B5.quest_desc: ["收集 1 份&6黄金烤串&r，放在背包中即可完成；不消耗物品。"]
+	quest.3ED7F5D8E93E62B5.quest_subtitle: "炭火烤串"
+	quest.3ED7F5D8E93E62B5.title: "黄金烤串"
+	quest.3F2151C8A1A78632.quest_desc: ["收集 1 份&6下界薯条拼盘&r，放在背包中即可完成；不消耗物品。"]
+	quest.3F2151C8A1A78632.quest_subtitle: "凉菜配食"
+	quest.3F2151C8A1A78632.title: "下界薯条拼盘"
+	quest.3F5FC9431EC91332.quest_desc: ["收集 1 份&6烤苕皮串&r，放在背包中即可完成；不消耗物品。"]
+	quest.3F5FC9431EC91332.quest_subtitle: "炭火烤串"
+	quest.3F5FC9431EC91332.title: "烤苕皮串"
+	quest.3F9AD26515469AD6.quest_desc: ["收集 1 份&6紫颂果意面&r，放在背包中即可完成；不消耗物品。"]
+	quest.3F9AD26515469AD6.quest_subtitle: "米面主食"
+	quest.3F9AD26515469AD6.title: "紫颂果意面"
+	quest.40A070CA603DF8FF.quest_desc: ["收集 1 份&6糍粑&r，放在背包中即可完成；不消耗物品。"]
+	quest.40A070CA603DF8FF.quest_subtitle: "甜点小食"
+	quest.40A070CA603DF8FF.title: "糍粑"
+	quest.40CB23ADAF8488D9.quest_desc: ["收集 1 份&6酸辣粉&r，放在背包中即可完成；不消耗物品。"]
+	quest.40CB23ADAF8488D9.quest_subtitle: "米面主食"
+	quest.40CB23ADAF8488D9.title: "酸辣粉"
+	quest.418003C87E99F135.quest_desc: ["收集 1 份&6罗宋汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.418003C87E99F135.quest_subtitle: "汤羹炖煮"
+	quest.418003C87E99F135.title: "罗宋汤"
+	quest.41CA51A13E2303D4.quest_desc: [
+		"&6联动点心 · 喜多与一口夹心&r"
+		"‘喜多夹心脆’是本模组的角色主题点心，物品提示写着‘凉前辈～’。结合名字与台词，可以将它理解为对《孤独摇滚！》中喜多郁代及其与山田凉互动的趣味致意。"
+		""
+		"‘夹心脆’强调外层与内馅的口感对比，但这个名字并不对应一种有固定历史配方的传统糕点。它的趣味在于把人物联动装进零食造型里，具体材料仍以游戏中的制作方式为准。"
+	]
+	quest.41CA51A13E2303D4.quest_subtitle: "联动点心"
+	quest.41CA51A13E2303D4.title: "喜多夹心脆"
+	quest.4225A8969601615A.quest_desc: [
+		"收集 1 份&6荷包紫颂烧&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.4225A8969601615A.quest_subtitle: "大盘宴席"
+	quest.4225A8969601615A.title: "荷包紫颂烧"
+	quest.422947D83ED8FF20.quest_desc: [
+		"&6矿工头顶有星光，背包里有圆石，绩效表上还有未完成。&r"
+		""
+		"金葡萄汁与铁粒合酿出这位矿井常客。陈酿到好品质后，它能带来急迫效果，让镐子也跟着提起精神。品质、陈酿与饮用效果联系在一起，正是这份酒单值得慢慢养成的地方。"
+		""
+		"&7‘喝完就下班。’镐子听了，默默把这句话记进了反诈笔记。&r"
+	]
+	quest.422947D83ED8FF20.quest_subtitle: "酿造酒饮"
+	quest.422947D83ED8FF20.title: "矿工之星"
+	quest.42871FB93FC59CE3.quest_desc: [
+		"收集 1 份&6秘制烤串&r，放在背包中即可完成；不消耗物品。"
+		"任意配方、调味的秘制烤串均可完成本任务。"
+	]
+	quest.42871FB93FC59CE3.quest_subtitle: "炭火烤串"
+	quest.42871FB93FC59CE3.title: "秘制烤串"
+	quest.43AFC0AEE6BD3A9C.quest_desc: ["收集 1 份&6麻辣香锅&r，放在背包中即可完成；不消耗物品。"]
+	quest.43AFC0AEE6BD3A9C.quest_subtitle: "风味热菜"
+	quest.43AFC0AEE6BD3A9C.title: "麻辣香锅"
+	quest.43E132734F014622.quest_desc: ["收集 1 份&6河豚汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.43E132734F014622.quest_subtitle: "汤羹炖煮"
+	quest.43E132734F014622.title: "河豚汤"
+	quest.43F6892D4DE78DF3.quest_desc: [
+		"收集 1 份&6香煎骑士牛排&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.43F6892D4DE78DF3.quest_subtitle: "大盘宴席"
+	quest.43F6892D4DE78DF3.title: "香煎骑士牛排"
+	quest.44492342CA62BAAE.quest_desc: [
+		"森罗物语：厨房的美食收藏，共 105 项，按食物类型分区排列。"
+		"每道菜收集 1 份，放在背包中即可检测；任务不消耗物品。"
+		"点击任务中的物品图标查看 JEI 配方。可摆放的大盘菜、拼盘、整盘点心和饮品也已收录。"
+		"同一道菜的不同品质、调味、剩余份数等状态均可识别；无需为每种状态重复收集。"
+		"分类：基础熟食、米面主食、面点小吃、风味热菜、凉菜配食、汤羹炖煮、大盘宴席、拼盘与整盘点心、甜点小食、茶饮奶茶。"
+		"本页作为菜单说明，可手动勾选；不影响任何菜品的收集。"
+	]
+	quest.44492342CA62BAAE.quest_subtitle: "按分类收集本附属的美食"
+	quest.44492342CA62BAAE.title: "本章菜单 · 105 道"
+	quest.4464B3AC7C380516.quest_desc: [
+		"&6茶饮 · 红茶的颜色从哪里来&r"
+		"这款模组饮品适合从‘冰红茶’这个类别来认识。红茶制作中的关键变化是茶叶成分的酶促氧化，它参与形成较深的叶色、茶汤颜色与特有香气；英文 Black Tea 通常对应中文的红茶。"
+		""
+		"传统说法有时称红茶为‘全发酵茶’，但不能把这个词直接理解成酵母酿酒。把红茶冷却，再配合甜味或果香，就能构成冰茶风格；‘劲凉’是这个游戏物品的名称，并非固定的茶叶品种。"
+	]
+	quest.4464B3AC7C380516.quest_subtitle: "清凉饮品"
+	quest.4464B3AC7C380516.title: "劲凉冰红茶"
+	quest.448A4C781F62AEA1.quest_desc: ["收集 1 份&6蒜蓉生蚝&r，放在背包中即可完成；不消耗物品。"]
+	quest.448A4C781F62AEA1.quest_subtitle: "风味热菜"
+	quest.448A4C781F62AEA1.title: "蒜蓉生蚝"
+	quest.449AD4ED87F8B387.quest_desc: ["收集 1 份&6糖醋里脊盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.449AD4ED87F8B387.quest_subtitle: "米面主食"
+	quest.449AD4ED87F8B387.title: "糖醋里脊盖饭"
+	quest.44A2B26E4EE3E1CC.quest_desc: [
+		"收集 1 份&6附魔金苹果拼盘&r，放在背包中即可完成；不消耗物品。"
+		"这里收集整盘成品，与单份食物分别记录。"
+	]
+	quest.44A2B26E4EE3E1CC.quest_subtitle: "拼盘与整盘点心"
+	quest.44A2B26E4EE3E1CC.title: "附魔金苹果拼盘"
+	quest.44E06C5FFEA7BC64.quest_desc: ["收集 1 份&6龙舒芙蕾&r，放在背包中即可完成；不消耗物品。"]
+	quest.44E06C5FFEA7BC64.quest_subtitle: "甜点小食"
+	quest.44E06C5FFEA7BC64.title: "龙舒芙蕾"
+	quest.44E8C6495986DE07.quest_desc: ["收集 1 份&6诡异霉烂肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.44E8C6495986DE07.quest_subtitle: "风味热菜"
+	quest.44E8C6495986DE07.title: "诡异霉烂肉"
+	quest.45DA95B8EA357173.quest_desc: [
+		"&6小麦的同学去做面包了，它选择去橡木桶里深造。&r"
+		""
+		"威士忌从谷物出发，经过糖化、发酵、蒸馏，再在木桶中熟成。桶的种类与陈年过程会影响风味，有些走果香与甜香路线，有些还带着泥煤烘麦留下的烟熏个性。"
+		""
+		"&7所谓成熟，就是经历过岁月，终于能自带一点故事感。&r"
+	]
+	quest.45DA95B8EA357173.quest_subtitle: "酿造酒饮"
+	quest.45DA95B8EA357173.title: "威士忌"
+	quest.46602AC81E71FEF8.quest_desc: [
+		"收集 1 份&6油泼鱼&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.46602AC81E71FEF8.quest_subtitle: "大盘宴席"
+	quest.46602AC81E71FEF8.title: "油泼鱼"
+	quest.46B9EA08C7F85B87.quest_desc: [
+		"&6甜浆果终于凭本事上桌，采摘时扎人的事先不提。&r"
+		""
+		"果酒的酸甜感由果实本身的酸、发酵后剩下的糖等共同决定。莓果的鲜活果香很适合走轻快路线，酸度还能让甜味有个转弯，喝起来更像一段有起伏的小曲。"
+		""
+		"&7种的时候步步带刺，装瓶后句句好甜。这果子多少有点反差。&r"
+	]
+	quest.46B9EA08C7F85B87.quest_subtitle: "酿造酒饮"
+	quest.46B9EA08C7F85B87.title: "甜浆果酒"
+	quest.47007E786EA1F7E7.quest_desc: ["收集 1 份&6麻辣香锅盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.47007E786EA1F7E7.quest_subtitle: "米面主食"
+	quest.47007E786EA1F7E7.title: "麻辣香锅盖饭"
+	quest.47DEF5747238D6A6.quest_desc: ["收集 1 份&6迷之烤串&r，放在背包中即可完成；不消耗物品。"]
+	quest.47DEF5747238D6A6.quest_subtitle: "炭火烤串"
+	quest.47DEF5747238D6A6.title: "迷之烤串"
+	quest.47E004684F07DCF0.quest_desc: ["收集 1 份&6回锅肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.47E004684F07DCF0.quest_subtitle: "风味热菜"
+	quest.47E004684F07DCF0.title: "回锅肉"
+	quest.48185001395B0D22.quest_desc: ["收集 1 份&6番茄炒蛋盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.48185001395B0D22.quest_subtitle: "米面主食"
+	quest.48185001395B0D22.title: "番茄炒蛋盖饭"
+	quest.484B9E208ED67E45.quest_desc: ["收集 1 份&6烤土豆片串&r，放在背包中即可完成；不消耗物品。"]
+	quest.484B9E208ED67E45.quest_subtitle: "炭火烤串"
+	quest.484B9E208ED67E45.title: "烤土豆片串"
+	quest.486877B828AEBA7B.quest_desc: ["收集 1 份&6凉拌折耳根&r，放在背包中即可完成；不消耗物品。"]
+	quest.486877B828AEBA7B.quest_subtitle: "凉拌小菜"
+	quest.486877B828AEBA7B.title: "凉拌折耳根"
+	quest.494B7B8E3CABFF4B.quest_desc: [
+		"收集 1 份&6黄金沙拉&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.494B7B8E3CABFF4B.quest_subtitle: "大盘宴席"
+	quest.494B7B8E3CABFF4B.title: "黄金沙拉"
+	quest.496303A20AAF7570.quest_desc: ["收集 1 份&6潜影贝冰淇淋&r，放在背包中即可完成；不消耗物品。"]
+	quest.496303A20AAF7570.quest_subtitle: "甜点小食"
+	quest.496303A20AAF7570.title: "潜影贝冰淇淋"
+	quest.49DBB2CC5DBD65CE.quest_desc: ["收集 1 份&6星之炖菜&r，放在背包中即可完成；不消耗物品。"]
+	quest.49DBB2CC5DBD65CE.quest_subtitle: "汤羹炖煮"
+	quest.49DBB2CC5DBD65CE.title: "星之炖菜"
+	quest.4B57A04CD9C7FDF0.quest_desc: [
+		"收集 1 份&6暗黑龙排&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.4B57A04CD9C7FDF0.quest_subtitle: "大盘宴席"
+	quest.4B57A04CD9C7FDF0.title: "暗黑龙排"
+	quest.4BB30CC9E58B8DA1.quest_desc: ["收集 1 份&6烤末影珍珠串&r，放在背包中即可完成；不消耗物品。"]
+	quest.4BB30CC9E58B8DA1.quest_subtitle: "炭火烤串"
+	quest.4BB30CC9E58B8DA1.title: "烤末影珍珠串"
+	quest.4BF4F89149CC3AE0.quest_desc: [
+		"收集 1 份&6诡异菌瓦罐汤&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.4BF4F89149CC3AE0.quest_subtitle: "大盘宴席"
+	quest.4BF4F89149CC3AE0.title: "诡异菌瓦罐汤"
+	quest.4C870F37A001E492.quest_desc: ["收集 1 份&6热干面&r，放在背包中即可完成；不消耗物品。"]
+	quest.4C870F37A001E492.quest_subtitle: "米面主食"
+	quest.4C870F37A001E492.title: "热干面"
+	quest.4CB7157D17FDB862.quest_desc: [
+		"&6Highball · 威士忌与苏打水&r"
+		"嗨棒是 Highball 的音译。广义上它是一类烈酒搭配较多无酒精调和饮料的长饮；在日本饮酒文化中，‘嗨棒’尤其常指威士忌、冰与苏打水的组合。"
+		""
+		"这种组合把木桶风味放进带气泡的清爽口感里，杯中的冰也会同时影响温度与稀释程度。它和使用汤力水的金汤力不同：普通苏打水没有汤力水那样标志性的奎宁苦味。"
+	]
+	quest.4CB7157D17FDB862.quest_subtitle: "调制鸡尾酒"
+	quest.4CB7157D17FDB862.title: "嗨棒"
+	quest.4CDCFA52E21B9B4B.quest_desc: [
+		"&6发光浆果与荧石粉联手，把酒馆开成了灵感充电站。&r"
+		""
+		"萤花酿的好品质路线带着灵视，光听效果名就很有夜游气氛。品酒也讲究调动感官：眼睛看颜色，鼻子找香气，舌头尝酸甜，最后再让记忆为这一杯存个档。"
+		""
+		"&7别的酒喝完看星星，这杯看起来准备直接和星星建群。&r"
+	]
+	quest.4CDCFA52E21B9B4B.quest_subtitle: "酿造酒饮"
+	quest.4CDCFA52E21B9B4B.title: "萤花酿"
+	quest.4D00B92183CC77A9.quest_desc: ["收集 1 份&6米饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.4D00B92183CC77A9.quest_subtitle: "米面主食"
+	quest.4D00B92183CC77A9.title: "米饭"
+	quest.4D512D85305DCE04.quest_desc: [
+		"&6甘蔗长在河边，职业规划却是扬帆出海。&r"
+		""
+		"朗姆酒从甘蔗家族出发，糖蜜或甘蔗汁经过发酵与蒸馏，便有了热带酒杯的底气。轻盈的白朗姆很适合衬托青柠与薄荷，陈年风格则常把甜香与木桶气息带上桌。"
+		""
+		"&7海盗还没登场，脑内已经有人在问：我的朗姆酒呢？&r"
+	]
+	quest.4D512D85305DCE04.quest_subtitle: "酿造酒饮"
+	quest.4D512D85305DCE04.title: "朗姆酒"
+	quest.4D8971AB98944146.quest_desc: ["收集 1 份&6恐惧浓汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.4D8971AB98944146.quest_subtitle: "汤羹炖煮"
+	quest.4D8971AB98944146.title: "恐惧浓汤"
+	quest.4DE48E33675486C3.quest_desc: ["收集 1 份&6花茶&r，放在背包中即可完成；不消耗物品。"]
+	quest.4DE48E33675486C3.quest_subtitle: "茶饮奶茶"
+	quest.4DE48E33675486C3.title: "花茶"
+	quest.4E031B264DABE0A8.quest_desc: [
+		"&6村民看了想报价，调酒师看了想配色。&r"
+		""
+		"三份绿色系原料在雪克杯里相逢，组成这杯翡翠。调酒的颜色可以来自基酒、利口酒与果汁，颜色统一也能做出不同香气层次；这杯还附送长臂，主题从翠绿一路延伸到了伸手可及。"
+		""
+		"&7财富自由暂时没实现，伸手自由已经先到账。&r"
+	]
+	quest.4E031B264DABE0A8.quest_subtitle: "调制鸡尾酒"
+	quest.4E031B264DABE0A8.title: "翡翠"
+	quest.4E91A4EA2F4AC7E6.quest_desc: [
+		"&6葡萄酒的进阶转职：白兰地。&r"
+		""
+		"葡萄发酵成酒，再经蒸馏，便能走上葡萄白兰地的路线。橡木桶陈年又会让酒液发展出木香、香料与更圆润的口感，果园的少年就这样练出了酒窖老干部的气质。"
+		""
+		"&7同学聚会时它只说一句‘我在桶里历练过’，全桌顿时肃然起敬。&r"
+	]
+	quest.4E91A4EA2F4AC7E6.quest_subtitle: "酿造酒饮"
+	quest.4E91A4EA2F4AC7E6.title: "白兰地"
+	quest.4F402C9D95C056EA.quest_desc: ["收集 1 份&6岩浆膏布丁&r，放在背包中即可完成；不消耗物品。"]
+	quest.4F402C9D95C056EA.quest_subtitle: "甜点小食"
+	quest.4F402C9D95C056EA.title: "岩浆膏布丁"
+	quest.4F50FC4FCA7BD9FB.quest_desc: ["收集 1 份&6紫颂汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.4F50FC4FCA7BD9FB.quest_subtitle: "汤羹炖煮"
+	quest.4F50FC4FCA7BD9FB.title: "紫颂汤"
+	quest.50520AA3F3C5D9F3.quest_desc: [
+		"收集 1 份&6茄子酿肉&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.50520AA3F3C5D9F3.quest_subtitle: "大盘宴席"
+	quest.50520AA3F3C5D9F3.title: "茄子酿肉"
+	quest.50ACBAD46B9FD854.quest_desc: [
+		"收集 1 份&6佛跳墙&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.50ACBAD46B9FD854.quest_subtitle: "大盘宴席"
+	quest.50ACBAD46B9FD854.title: "佛跳墙"
+	quest.50E43374F255B055.quest_desc: [
+		"收集 1 份&6冷肉炙&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.50E43374F255B055.quest_subtitle: "大盘宴席"
+	quest.50E43374F255B055.title: "冷肉炙"
+	quest.521F0DBBECAAF078.quest_desc: ["收集 1 份&6夫妻肺片&r，放在背包中即可完成；不消耗物品。"]
+	quest.521F0DBBECAAF078.quest_subtitle: "凉菜配食"
+	quest.521F0DBBECAAF078.title: "夫妻肺片"
+	quest.523627B0F4D08B66.quest_desc: ["收集 1 份&6烤蘑菇串&r，放在背包中即可完成；不消耗物品。"]
+	quest.523627B0F4D08B66.quest_subtitle: "炭火烤串"
+	quest.523627B0F4D08B66.title: "烤蘑菇串"
+	quest.525056F5366527F3.quest_desc: ["收集 1 份&6烤恶魂触手&r，放在背包中即可完成；不消耗物品。"]
+	quest.525056F5366527F3.quest_subtitle: "基础熟食"
+	quest.525056F5366527F3.title: "烤恶魂触手"
+	quest.53153E4E64C9C259.quest_desc: ["收集 1 份&6烤中翅串&r，放在背包中即可完成；不消耗物品。"]
+	quest.53153E4E64C9C259.quest_subtitle: "炭火烤串"
+	quest.53153E4E64C9C259.title: "烤中翅串"
+	quest.538563D7676D2F4F.quest_desc: ["收集 1 份&6喜糖&r，放在背包中即可完成；不消耗物品。"]
+	quest.538563D7676D2F4F.quest_subtitle: "糖果甜食"
+	quest.538563D7676D2F4F.title: "喜糖"
+	quest.5492274A0AAB4AA3.quest_desc: [
+		"收集 1 份&6珍珠咕噜肉&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.5492274A0AAB4AA3.quest_subtitle: "大盘宴席"
+	quest.5492274A0AAB4AA3.title: "珍珠咕噜肉"
+	quest.56390498EF4FD079.quest_desc: ["收集 1 份&6青椒炒鱿鱼须&r，放在背包中即可完成；不消耗物品。"]
+	quest.56390498EF4FD079.quest_subtitle: "风味热菜"
+	quest.56390498EF4FD079.title: "青椒炒鱿鱼须"
+	quest.56BE06A2362AF2E0.quest_desc: ["收集 1 份&6南瓜粥&r，放在背包中即可完成；不消耗物品。"]
+	quest.56BE06A2362AF2E0.quest_subtitle: "米面主食"
+	quest.56BE06A2362AF2E0.title: "南瓜粥"
+	quest.56EE8C16CCB984F0.quest_desc: [
+		"收集 1 份&6浇汁龙首&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.56EE8C16CCB984F0.quest_subtitle: "大盘宴席"
+	quest.56EE8C16CCB984F0.title: "浇汁龙首"
+	quest.583ED9EE42D55957.quest_desc: ["收集 1 份&6熟炽足兽肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.583ED9EE42D55957.quest_subtitle: "基础熟食"
+	quest.583ED9EE42D55957.title: "熟炽足兽肉"
+	quest.587E86ECC2D3EA55.quest_desc: [
+		"&6配方保密，风味开盲盒，店长的表情尤其值得观察。&r"
+		""
+		"遇上猜不出原料的鸡尾酒，可以按香气、酸甜、口感和余味逐项判断。盲品的乐趣，就是先让感官作答，再看标签揭晓；哪怕猜错，也能知道自己到底喜欢哪一口。"
+		""
+		"&7‘我喝出了复杂的层次。’‘很好，下一题：你记得放了什么吗？’&r"
+	]
+	quest.587E86ECC2D3EA55.quest_subtitle: "调制鸡尾酒"
+	quest.587E86ECC2D3EA55.title: "谜之鸡尾酒"
+	quest.58B349A24B76AED1.quest_desc: ["收集 1 份&6牛肉面&r，放在背包中即可完成；不消耗物品。"]
+	quest.58B349A24B76AED1.quest_subtitle: "米面主食"
+	quest.58B349A24B76AED1.title: "牛肉面"
+	quest.58C6F2946D28B03E.quest_desc: ["收集 1 份&6烤骨肉相连串&r，放在背包中即可完成；不消耗物品。"]
+	quest.58C6F2946D28B03E.quest_subtitle: "炭火烤串"
+	quest.58C6F2946D28B03E.title: "烤骨肉相连串"
+	quest.593FC267A686CEC3.quest_desc: ["收集 1 份&6烤鱿鱼须串&r，放在背包中即可完成；不消耗物品。"]
+	quest.593FC267A686CEC3.quest_subtitle: "炭火烤串"
+	quest.593FC267A686CEC3.title: "烤鱿鱼须串"
+	quest.59561B1F69C8D03F.quest_desc: [
+		"收集 1 份&6翻糖蛛眼&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.59561B1F69C8D03F.quest_subtitle: "大盘宴席"
+	quest.59561B1F69C8D03F.title: "翻糖蛛眼"
+	quest.59CAF9F6A5B749D8.quest_desc: [
+		"&6欢迎光临。镐子靠墙放，烦恼先挂门口。&r"
+		""
+		"本店酒单共 39 项，分为酿造酒饮、调制鸡尾酒、果汁与醋。既有葡萄的进阶就业，也有雪克杯的即兴发挥，最后还给饺子留了个蘸料席。"
+		"每款收集 1 份，放在背包中即可完成；不消耗物品。不同品质与组件状态均可识别，收藏无需先练成品酒大师。"
+		"点击任务中的物品图标可查看 JEI 配方。菜单页可手动勾选，各款饮品独立收集。"
+		""
+		"&7本店的知识有一点，包袱也有一点。请慢慢看，酵母已经替各位加过班了。&r"
+	]
+	quest.59CAF9F6A5B749D8.quest_subtitle: "按分类收集本附属的美食"
+	quest.59CAF9F6A5B749D8.title: "本章菜单 · 39 道"
+	quest.59ECA4C47AA8B479.quest_desc: [
+		"&6一页酒单，一趟风味旅行&r"
+		"从金酒的杜松香、威士忌的木桶风味，到米酿清酒和苹果西打，本章为 31 种酒饮与点心准备了各自的小百科。打开具体任务，可以了解它们的原料、工艺、名字与文化背景。"
+		""
+		"经典鸡尾酒介绍参考现实中的常见配方；模组为游玩简化了调制方式，两者不必逐项对应。趣味酒名与联动点心会注明游戏设定，现实中的酒精度、风味和原料也不能直接当作游戏数值。"
+		""
+		"&e收藏方式&r：每项收集 1 份，放在背包中即可检测，不消耗物品。点击任务中的物品图标可查看 JEI 配方。不同品质、调味和剩余份数等状态无需重复收集。"
+		"本菜单可手动勾选，不影响其余收藏任务。"
+	]
+	quest.59ECA4C47AA8B479.quest_subtitle: "按分类收集本附属的美食"
+	quest.59ECA4C47AA8B479.title: "本章菜单 · 31 道"
+	quest.5A2F0B77F515F0E0.quest_desc: ["收集 1 份&6滑蛋牛肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.5A2F0B77F515F0E0.quest_subtitle: "风味热菜"
+	quest.5A2F0B77F515F0E0.title: "滑蛋牛肉"
+	quest.5AAA22159781A731.quest_desc: ["收集 1 份&6烈焰烤串&r，放在背包中即可完成；不消耗物品。"]
+	quest.5AAA22159781A731.quest_subtitle: "风味烤串"
+	quest.5AAA22159781A731.title: "烈焰烤串"
+	quest.5AF34E62AC19AA95.quest_desc: ["收集 1 份&6熔岩果冻&r，放在背包中即可完成；不消耗物品。"]
+	quest.5AF34E62AC19AA95.quest_subtitle: "甜点小食"
+	quest.5AF34E62AC19AA95.title: "熔岩果冻"
+	quest.5B2EA8DCC90779AE.quest_desc: [
+		"&6中国贵州 · 酱香型白酒&r"
+		"贵州茅台酒以高粱、小麦和水为原料，生产涵盖制曲、制酒、贮存与勾兑。高温制曲、堆积发酵和蒸馏等环节，共同参与形成它的酱香风格。"
+		""
+		"‘酱香’是对白酒香型的命名，并不是往酒里加入酱油。这里的‘勾兑’也有明确的工艺含义：将不同基酒进行组合，使成品风格协调稳定；单凭这个词，不能判断一瓶酒的好坏。"
+	]
+	quest.5B2EA8DCC90779AE.quest_subtitle: "世界名酒"
+	quest.5B2EA8DCC90779AE.title: "飞天茅台"
+	quest.5BD496F226150588.quest_desc: ["收集 1 份&6烤羊肉串&r，放在背包中即可完成；不消耗物品。"]
+	quest.5BD496F226150588.quest_subtitle: "炭火烤串"
+	quest.5BD496F226150588.title: "烤羊肉串"
+	quest.5C6A2CCBC53D0A95.quest_desc: ["收集 1 份&6烤黏液串&r，放在背包中即可完成；不消耗物品。"]
+	quest.5C6A2CCBC53D0A95.quest_subtitle: "炭火烤串"
+	quest.5C6A2CCBC53D0A95.title: "烤黏液串"
+	quest.5DB0B3D66997E26C.quest_desc: ["收集 1 份&6炒末影螨肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.5DB0B3D66997E26C.quest_subtitle: "风味热菜"
+	quest.5DB0B3D66997E26C.title: "炒末影螨肉"
+	quest.5DBB8D1E5C1CEE4C.quest_desc: [
+		"收集 1 份&6视神经咕噜肉&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.5DBB8D1E5C1CEE4C.quest_subtitle: "大盘宴席"
+	quest.5DBB8D1E5C1CEE4C.title: "视神经咕噜肉"
+	quest.5E2B4C7604496481.quest_desc: ["收集 1 份&6地三鲜盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.5E2B4C7604496481.quest_subtitle: "米面主食"
+	quest.5E2B4C7604496481.title: "地三鲜盖饭"
+	quest.5E417BCBE750C0B6.quest_desc: [
+		"森罗物语：烧烤的美食收藏，共 34 项，按食物类型分区排列。"
+		"每道菜收集 1 份，放在背包中即可检测；任务不消耗物品。"
+		"点击任务中的物品图标查看 JEI 配方。可摆放的大盘菜、拼盘、整盘点心和饮品也已收录。"
+		"同一道菜的不同品质、调味、剩余份数等状态均可识别；无需为每种状态重复收集。"
+		"分类：米面主食、风味热菜、汤羹炖煮、烤物小食、凉拌小菜、炭火烤串、糖果甜食。"
+		"本页作为菜单说明，可手动勾选；不影响任何菜品的收集。"
+	]
+	quest.5E417BCBE750C0B6.quest_subtitle: "按分类收集本附属的美食"
+	quest.5E417BCBE750C0B6.title: "本章菜单 · 34 道"
+	quest.5EAA6C782BB5DB8B.quest_desc: [
+		"&6酵母下班之后，醋酸菌接过了工牌。&r"
+		""
+		"酿醋常会经历两棒接力：先把糖发酵成酒精，再由醋酸菌在有氧条件下把酒精转成醋酸。那股鲜明酸味，就是第二班员工交出的成绩，拿来提味、解腻都很有存在感。"
+		""
+		"&7你以为酒馆出了岔子，饺子却觉得自己等到了天选搭档。&r"
+	]
+	quest.5EAA6C782BB5DB8B.quest_subtitle: "果汁与醋"
+	quest.5EAA6C782BB5DB8B.title: "醋"
+	quest.5EE6E52227A2B287.quest_desc: [
+		"&6把落日装进酒瓶，顺手给夕阳办了张年卡。&r"
+		""
+		"金葡萄汁遇上烈焰粉，酒名与配料都透着暖色调。品酒还有个叫‘余味’的观察点：咽下之后，香气与滋味停留多久、如何变化，都值得留意。夕阳落山，杯中也可以留一段尾韵。"
+		""
+		"&7白天的进度条归零了，晚霞的售后服务还在继续。&r"
+	]
+	quest.5EE6E52227A2B287.quest_subtitle: "酿造酒饮"
+	quest.5EE6E52227A2B287.title: "落日余晖"
+	quest.5F1EA034DAC63E47.quest_desc: ["收集 1 份&6刺身&r，放在背包中即可完成；不消耗物品。"]
+	quest.5F1EA034DAC63E47.quest_subtitle: "风味热菜"
+	quest.5F1EA034DAC63E47.title: "刺身"
+	quest.5F3807082F77CEC9.quest_desc: [
+		"&6可以开香槟，但建议先确认苦力怕已经下班。&r"
+		""
+		"香槟的气泡来自瓶内二次发酵：糖和酵母再次上岗，生成的二氧化碳留在密封酒瓶中，开瓶后才化成一串串气泡。小小一口，酿酒师连气氛组都提前安排好了。"
+		""
+		"&7提前开香槟是个梗，酵母提前收工可真没泡。&r"
+	]
+	quest.5F3807082F77CEC9.quest_subtitle: "酿造酒饮"
+	quest.5F3807082F77CEC9.title: "香槟"
+	quest.5F487B76DB7FB288.quest_desc: [
+		"&6雪莉的家传秘技：让年轻酒向老酒认真请教。&r"
+		""
+		"雪莉很有代表性的熟成方法叫索莱拉：逐批取出老酒，再用较年轻的酒补入，不同年份就这样接力。还有酒款会在酵母形成的‘酒花’下熟成，把时间酿成独特风味。"
+		""
+		"&7别人家是传家宝，它家是传家桶。祖传配方还在持续更新。&r"
+	]
+	quest.5F487B76DB7FB288.quest_subtitle: "酿造酒饮"
+	quest.5F487B76DB7FB288.title: "雪莉"
+	quest.5FA81F6B92B3DFF1.quest_desc: ["收集 1 份&6下界芦苇炖菜&r，放在背包中即可完成；不消耗物品。"]
+	quest.5FA81F6B92B3DFF1.quest_subtitle: "汤羹炖煮"
+	quest.5FA81F6B92B3DFF1.title: "下界芦苇炖菜"
+	quest.5FDE860747329966.quest_desc: ["收集 1 份&6熟丸子&r，放在背包中即可完成；不消耗物品。"]
+	quest.5FDE860747329966.quest_subtitle: "基础熟食"
+	quest.5FDE860747329966.title: "熟丸子"
+	quest.5FE4FE16638C8323.quest_desc: ["收集 1 份&6胡椒猪肚鸡汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.5FE4FE16638C8323.quest_subtitle: "汤羹炖煮"
+	quest.5FE4FE16638C8323.title: "胡椒猪肚鸡汤"
+	quest.60037BC87D346AF3.quest_desc: ["收集 1 份&6酥油茶&r，放在背包中即可完成；不消耗物品。"]
+	quest.60037BC87D346AF3.quest_subtitle: "茶饮奶茶"
+	quest.60037BC87D346AF3.title: "酥油茶"
+	quest.60642CA52A96AE26.quest_desc: [
+		"&6修机器找扳手，修心情先看看这杯螺丝起子。&r"
+		""
+		"螺丝起子的经典搭配很直白：伏特加加橙汁。干净的基酒托住橙子的酸甜与果香，越是简单的组合，果汁的新鲜度与配比就越容易被喝出来。少即是多，在这杯里相当有说服力。"
+		""
+		"&7工具箱找不到它，酒单上一翻一个准。&r"
+	]
+	quest.60642CA52A96AE26.quest_subtitle: "调制鸡尾酒"
+	quest.60642CA52A96AE26.title: "螺丝起子"
+	quest.60A65FB80ABC3796.quest_desc: [
+		"&6别人心动，你的心开始输出应力。&r"
+		""
+		"黄铜是铜与锌组成的合金，金黄色泽让它很有机械与仪表的气质。三份金色系原料调出的黄铜心脏，把这套审美搬上了吧台；喝下获得的醇热，更像给胸口的小锅炉点了火。"
+		""
+		"&7机械动力玩家的浪漫：这颗心，应该还能带一组齿轮。&r"
+	]
+	quest.60A65FB80ABC3796.quest_subtitle: "调制鸡尾酒"
+	quest.60A65FB80ABC3796.title: "黄铜心脏"
+	quest.60F1BE65080E1048.quest_desc: [
+		"收集 1 份&6一盘粽子&r，放在背包中即可完成；不消耗物品。"
+		"这里收集整盘成品，与单份食物分别记录。"
+	]
+	quest.60F1BE65080E1048.quest_subtitle: "拼盘与整盘点心"
+	quest.60F1BE65080E1048.title: "一盘粽子"
+	quest.61AF79D54795540B.quest_desc: [
+		"收集 1 份&6卤肉饭&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.61AF79D54795540B.quest_subtitle: "大盘宴席"
+	quest.61AF79D54795540B.title: "卤肉饭"
+	quest.62D6FC029F83E155.quest_desc: [
+		"&6穿着白裙来赴约，出场却自带柠檬的锋芒。&r"
+		""
+		"白色佳人的经典组合是金酒、橙味利口酒与柠檬汁。金酒的草本香撑场，橙香添一层甜润，柠檬把线条收紧；酒、甜、酸三方谈妥，优雅就有了具体配方。"
+		""
+		"&7看似温柔的佳人，连酸甜比例都很有主见。&r"
+	]
+	quest.62D6FC029F83E155.quest_subtitle: "调制鸡尾酒"
+	quest.62D6FC029F83E155.title: "白色佳人"
+	quest.6303EFC88F707A07.quest_desc: ["收集 1 份&6回锅肉盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.6303EFC88F707A07.quest_subtitle: "米面主食"
+	quest.6303EFC88F707A07.title: "回锅肉盖饭"
+	quest.6340CC5FE982EDB6.quest_desc: [
+		"森罗物语：国味的美食收藏，共 45 项，按食物类型分区排列。"
+		"每道菜收集 1 份，放在背包中即可检测；任务不消耗物品。"
+		"点击任务中的物品图标查看 JEI 配方。可摆放的大盘菜、拼盘、整盘点心和饮品也已收录。"
+		"同一道菜的不同品质、调味、剩余份数等状态均可识别；无需为每种状态重复收集。"
+		"分类：米面主食、风味热菜、凉菜配食、汤羹炖煮、大盘宴席、拼盘与整盘点心、甜点小食、茶饮奶茶、联动点心。"
+		"本页作为菜单说明，可手动勾选；不影响任何菜品的收集。"
+	]
+	quest.6340CC5FE982EDB6.quest_subtitle: "按分类收集本附属的美食"
+	quest.6340CC5FE982EDB6.title: "本章菜单 · 45 道"
+	quest.637F656CC41E9231.quest_desc: ["收集 1 份&6熔岩烤鸡&r，放在背包中即可完成；不消耗物品。"]
+	quest.637F656CC41E9231.quest_subtitle: "风味热菜"
+	quest.637F656CC41E9231.title: "熔岩烤鸡"
+	quest.64B5B7340507F194.quest_desc: [
+		"收集 1 份&6烈焰羊排&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.64B5B7340507F194.quest_subtitle: "大盘宴席"
+	quest.64B5B7340507F194.title: "烈焰羊排"
+	quest.64E88CCE57B6B560.quest_desc: ["收集 1 份&6肉夹馍&r，放在背包中即可完成；不消耗物品。"]
+	quest.64E88CCE57B6B560.quest_subtitle: "面点小吃"
+	quest.64E88CCE57B6B560.title: "肉夹馍"
+	quest.662723EF0CEBDEE0.quest_desc: ["收集 1 份&6焦糖下界猪儿虫&r，放在背包中即可完成；不消耗物品。"]
+	quest.662723EF0CEBDEE0.quest_subtitle: "风味热菜"
+	quest.662723EF0CEBDEE0.title: "焦糖下界猪儿虫"
+	quest.669B767609A8B49E.quest_desc: [
+		"收集 1 份&6龙蛋冰淇淋&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.669B767609A8B49E.quest_subtitle: "大盘宴席"
+	quest.669B767609A8B49E.title: "龙蛋冰淇淋"
+	quest.670709EF1855D744.quest_desc: ["收集 1 份&6牛丸汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.670709EF1855D744.quest_subtitle: "汤羹炖煮"
+	quest.670709EF1855D744.title: "牛丸汤"
+	quest.673D49F13E8027D6.quest_desc: [
+		"&6联动点心 · 藏在名字里的角色梗&r"
+		"‘凉山田筒’是模组中的联动冰点。结合‘波奇酱，借我点钱……’的物品提示，名字可读作对《孤独摇滚！》角色山田凉的趣味致意，而不是以‘凉山’命名的地方传统小吃。"
+		""
+		"官方角色介绍中，山田凉担任结束乐队的贝斯手，也有因购买乐器而手头拮据的设定。模组把角色名字、借钱台词与冰淇淋筒组合起来，做成了可以收藏的食物彩蛋。"
+	]
+	quest.673D49F13E8027D6.quest_subtitle: "联动点心"
+	quest.673D49F13E8027D6.title: "凉山田筒"
+	quest.6764DBC05281ECD0.quest_desc: ["收集 1 份&6末影薄荷糖&r，放在背包中即可完成；不消耗物品。"]
+	quest.6764DBC05281ECD0.quest_subtitle: "甜点小食"
+	quest.6764DBC05281ECD0.title: "末影薄荷糖"
+	quest.6768810E83502674.quest_desc: ["收集 1 份&6恶魂意面&r，放在背包中即可完成；不消耗物品。"]
+	quest.6768810E83502674.quest_subtitle: "米面主食"
+	quest.6768810E83502674.title: "恶魂意面"
+	quest.6770A7FB2F78CF8F.quest_desc: ["收集 1 份&6焦糖下界猪儿虫盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.6770A7FB2F78CF8F.quest_subtitle: "米面主食"
+	quest.6770A7FB2F78CF8F.title: "焦糖下界猪儿虫盖饭"
+	quest.6825D1F5ACC438F2.quest_desc: ["收集 1 份&6土豆炖牛肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.6825D1F5ACC438F2.quest_subtitle: "汤羹炖煮"
+	quest.6825D1F5ACC438F2.title: "土豆炖牛肉"
+	quest.686C9A07D28BB1CB.quest_desc: [
+		"&6同样是土豆，有的进了烤炉，有的选择重开职业树。&r"
+		""
+		"伏特加可以用谷物、土豆等原料酿造，再通过蒸馏得到风味较干净的烈酒。它在调酒里很会当队友：把舞台留给果汁与香料，自己默默撑起基酒的位置。"
+		""
+		"&7看着像个透明小角色，实际是全队的输出位。&r"
+	]
+	quest.686C9A07D28BB1CB.quest_subtitle: "酿造酒饮"
+	quest.686C9A07D28BB1CB.title: "伏特加"
+	quest.689810ECA779DA09.quest_desc: [
+		"&6趣味酒名 · 创意调饮怎样读&r"
+		"‘渣男’是本模组收录的趣味鸡尾酒名称。仅凭这个名字，无法确定现实中的基酒、度数或统一配方，也没有足够依据为它安排一段经典鸡尾酒的起源故事。"
+		""
+		"理解一杯创意调饮，可以从基酒、酸味、甜味、香气与口感入手。颜色负责第一眼的印象，配方才决定杯中的内容；漂亮的颜色或甜润的口感，都不能直接用来判断酒精含量。"
+	]
+	quest.689810ECA779DA09.quest_subtitle: "调制鸡尾酒"
+	quest.689810ECA779DA09.title: "渣男"
+	quest.68F73026506DB8EF.quest_desc: ["收集 1 份&6腊八粥&r，放在背包中即可完成；不消耗物品。"]
+	quest.68F73026506DB8EF.quest_subtitle: "米面主食"
+	quest.68F73026506DB8EF.title: "腊八粥"
+	quest.69D575F452C1373C.quest_desc: [
+		"&6前奏还没响，脑内已经出现一条很适合散步的古巴街道。&r"
+		""
+		"莫吉托把白朗姆、青柠、薄荷、糖与苏打水聚在一起。薄荷带香，青柠提酸，糖把棱角调柔，气泡再添一点轻快感。看着像杯清新的小花园，调起来却很讲究配合。"
+		""
+		"&7这杯的隐藏配料，是你忍不住自动播放的 BGM。&r"
+	]
+	quest.69D575F452C1373C.quest_subtitle: "调制鸡尾酒"
+	quest.69D575F452C1373C.title: "莫吉托"
+	quest.6A5E59E371148E69.quest_desc: [
+		"&6美国田纳西州 · 木炭与橡木桶&r"
+		"杰克丹尼（Jack Daniel’s）是创立于 1866 年的田纳西威士忌品牌。其经典 Old No. 7 在入桶前，会缓慢流经约三米厚的糖枫木炭，再进入内壁炙烤过的新美国白橡木桶熟成。"
+		""
+		"木炭处理与木桶熟成是两个不同环节：前者用于柔化酒液，后者让酒逐渐获得颜色及香草、烘烤一类风味。‘威士忌’既有谷物的起点，也有木桶与时间留下的痕迹。"
+	]
+	quest.6A5E59E371148E69.quest_subtitle: "世界名酒"
+	quest.6A5E59E371148E69.title: "杰克丹尼"
+	quest.6A65905874BDCEBE.quest_desc: ["收集 1 份&6潜影贝质炖&r，放在背包中即可完成；不消耗物品。"]
+	quest.6A65905874BDCEBE.quest_subtitle: "汤羹炖煮"
+	quest.6A65905874BDCEBE.title: "潜影贝质炖"
+	quest.6A666456F9D85EFD.quest_desc: ["收集 1 份&6青团&r，放在背包中即可完成；不消耗物品。"]
+	quest.6A666456F9D85EFD.quest_subtitle: "甜点小食"
+	quest.6A666456F9D85EFD.title: "青团"
+	quest.6A7DE3251C404C3F.quest_desc: ["收集 1 份&6凋零大骨汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.6A7DE3251C404C3F.quest_subtitle: "汤羹炖煮"
+	quest.6A7DE3251C404C3F.title: "凋零大骨汤"
+	quest.6ACB46168BBE7246.quest_desc: [
+		"&6英国 · 植物香气的蒸馏金酒&r"
+		"孟买蓝宝石（Bombay Sapphire）以杜松为风味核心，配合柠檬皮、芫荽籽等十种植物原料。它的特色工艺是蒸汽浸香：让酒精蒸汽经过植物原料，带走其中的芳香成分。"
+		""
+		"金酒的草本与柑橘香气让它成为金汤力等鸡尾酒的常见基酒。‘蓝宝石’是品牌名称，不能据此把它理解为蓝莓酒；认识金酒，先记住杜松这条风味主线。"
+	]
+	quest.6ACB46168BBE7246.quest_subtitle: "世界名酒"
+	quest.6ACB46168BBE7246.title: "孟买蓝宝石金酒"
+	quest.6ADAD56DDF70299E.quest_desc: [
+		"&6青梅负责酸，糖负责哄，酒负责让聊天进入正题。&r"
+		""
+		"梅酒常见的思路是把梅果、糖与基酒放在一起浸渍，让果实的酸香慢慢进入酒液。酸甜配平之后，梅子的个性还在，入口却柔和许多，很适合配点咸香的小食。"
+		""
+		"&7青梅煮酒论英雄，咱们先把下酒菜端齐。&r"
+	]
+	quest.6ADAD56DDF70299E.quest_subtitle: "酿造酒饮"
+	quest.6ADAD56DDF70299E.title: "梅酒"
+	quest.6AE12E128884BB46.quest_desc: [
+		"&6中国山西 · 汾酒与草本香气&r"
+		"这里的竹叶青指竹叶青酒，不是同名绿茶。它以汾酒为基酒，配合淡竹叶、橘皮、栀子等草本原料，形成区别于单纯清香型白酒的色泽和植物香气。"
+		""
+		"‘竹叶’点出了其中一种原料，却不是全部配方。认识这类酒，可以把基酒提供的酒体与草本带来的香气分开观察；它展示的是中国白酒基底与植物浸提风味结合的一种路径。"
+	]
+	quest.6AE12E128884BB46.quest_subtitle: "世界名酒"
+	quest.6AE12E128884BB46.title: "竹叶青"
+	quest.6BB68616719C09D8.quest_desc: [
+		"&6夏天太大装不进行李箱，那就先榨进杯子。&r"
+		""
+		"西瓜汁靠充足水分和清甜果味撑场，果肉带来的轻微质感也很讨喜。在调饮里，它适合搭配一点柑橘酸香，让甜味更鲜活；单独冰镇上桌，又是最直白的一份夏日快乐。"
+		""
+		"&7全桌都在研究年份，只有它认真研究怎样把夏天续杯。&r"
+	]
+	quest.6BB68616719C09D8.quest_subtitle: "果汁与醋"
+	quest.6BB68616719C09D8.title: "西瓜汁"
+	quest.6BC9BA173569BD9F.quest_desc: ["收集 1 份&6馅饼&r，放在背包中即可完成；不消耗物品。"]
+	quest.6BC9BA173569BD9F.quest_subtitle: "面点小吃"
+	quest.6BC9BA173569BD9F.title: "馅饼"
+	quest.6BFD719960566D13.quest_desc: [
+		"&6‘随便来一杯。’调酒师听完，决定认真发挥。&r"
+		""
+		"特调是酒馆展现个性的机会：基酒搭骨架，辅料铺香气，酸甜决定平衡，冰块融化还会参与调整浓度。几样材料能否合得来，全看调酒师怎样让它们在杯里各司其职。"
+		""
+		"&7配方写着店长推荐，翻译过来就是：今天这杯很有我的想法。&r"
+	]
+	quest.6BFD719960566D13.quest_subtitle: "调制鸡尾酒"
+	quest.6BFD719960566D13.title: "特调鸡尾酒"
+	quest.6C39CFF19C142416.quest_desc: ["收集 1 份&6馒头&r，放在背包中即可完成；不消耗物品。"]
+	quest.6C39CFF19C142416.quest_subtitle: "面点小吃"
+	quest.6C39CFF19C142416.title: "馒头"
+	quest.6C59ADE2C458A0E8.quest_desc: [
+		"收集 1 份&6一盘牛皮糖&r，放在背包中即可完成；不消耗物品。"
+		"这里收集整盘成品，与单份食物分别记录。"
+	]
+	quest.6C59ADE2C458A0E8.quest_subtitle: "拼盘与整盘点心"
+	quest.6C59ADE2C458A0E8.title: "一盘牛皮糖"
+	quest.6C6128220A3CFF25.quest_desc: ["收集 1 份&6熟五花肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.6C6128220A3CFF25.quest_subtitle: "基础熟食"
+	quest.6C6128220A3CFF25.title: "熟五花肉"
+	quest.6CA88DBA9A4A1D00.quest_desc: ["收集 1 份&6包子&r，放在背包中即可完成；不消耗物品。"]
+	quest.6CA88DBA9A4A1D00.quest_subtitle: "面点小吃"
+	quest.6CA88DBA9A4A1D00.title: "包子"
+	quest.6D34C082E2F1A905.quest_desc: [
+		"旅途再远，也要给自己留一个落脚的地方。"
+		""
+		"先在&b移动厕所&r设置出生点，随后离开几步，为自己调一杯&6长岛冰茶&r。"
+		"举杯，喝下它。听听命运会给你怎样的回响。"
+		""
+		"&8有些地方，你以为只是路过。&r"
+	]
+	quest.6D34C082E2F1A905.quest_subtitle: "一杯敬远方，一杯敬来处。"
+	quest.6D34C082E2F1A905.title: "宿命的回响"
+	quest.6D5D65279F5DDD2D.quest_desc: ["收集 1 份&6烤面筋串&r，放在背包中即可完成；不消耗物品。"]
+	quest.6D5D65279F5DDD2D.quest_subtitle: "炭火烤串"
+	quest.6D5D65279F5DDD2D.title: "烤面筋串"
+	quest.6E0A05336ED3EAB3.quest_desc: [
+		"收集 1 份&6寒带风味刺身&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.6E0A05336ED3EAB3.quest_subtitle: "大盘宴席"
+	quest.6E0A05336ED3EAB3.title: "寒带风味刺身"
+	quest.6E38F5E13A021C12.quest_desc: ["收集 1 份&6孟婆汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.6E38F5E13A021C12.quest_subtitle: "汤羹炖煮"
+	quest.6E38F5E13A021C12.title: "孟婆汤"
+	quest.6E8F6E9CBBC52C10.quest_desc: [
+		"收集 1 份&6一盘包子&r，放在背包中即可完成；不消耗物品。"
+		"这里收集整盘成品，与单份食物分别记录。"
+	]
+	quest.6E8F6E9CBBC52C10.quest_subtitle: "拼盘与整盘点心"
+	quest.6E8F6E9CBBC52C10.title: "一盘包子"
+	quest.6EACA26E337B746E.quest_desc: ["收集 1 份&6薄荷酱汁潜影贝质盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.6EACA26E337B746E.quest_subtitle: "米面主食"
+	quest.6EACA26E337B746E.title: "薄荷酱汁潜影贝质盖饭"
+	quest.6EE041FB1CC4AE06.quest_desc: ["收集 1 份&6港式丝袜奶茶&r，放在背包中即可完成；不消耗物品。"]
+	quest.6EE041FB1CC4AE06.quest_subtitle: "茶饮奶茶"
+	quest.6EE041FB1CC4AE06.title: "港式丝袜奶茶"
+	quest.6EF5438A54482B40.quest_desc: [
+		"&6冰茶 · 从热茶到冷饮&r"
+		"冰红茶以红茶茶汤为基础，冷却或加冰后饮用，甜味与柑橘风味都是常见变化。‘冰’描述温度，‘红茶’描述茶类；它与名字里有‘冰茶’的长岛鸡尾酒并不是同一种饮品。"
+		""
+		"这一杯还带有模组的‘肘击’趣味效果。那是游戏赋予物品的设定，不能当作现实茶饮的作用。认识现实冰茶时，关注茶底、糖与果汁等配料，比从游戏效果推断饮料特点更准确。"
+	]
+	quest.6EF5438A54482B40.quest_subtitle: "清凉饮品"
+	quest.6EF5438A54482B40.title: "冰红茶"
+	quest.6F5D5DD47F8194FD.quest_desc: [
+		"&6北极星指路，这杯负责把甜点桌的方向指出来。&r"
+		""
+		"甜白葡萄酒讲究糖与酸的平衡。残留的糖带来甜润，酸度则把口感撑起来，让浓甜仍有清爽的出口。冰葡萄汁再遇上浮冰，这份寒地气质算是直接叠满了。"
+		""
+		"&7生活偶尔很苦，甜白的岗位职责就是提供一点甜头。&r"
+	]
+	quest.6F5D5DD47F8194FD.quest_subtitle: "酿造酒饮"
+	quest.6F5D5DD47F8194FD.title: "北极星甜白"
+	quest.702A02EB5C95C366.quest_desc: ["收集 1 份&6灵魂炒肉盖饭&r，放在背包中即可完成；不消耗物品。"]
+	quest.702A02EB5C95C366.quest_subtitle: "米面主食"
+	quest.702A02EB5C95C366.title: "灵魂炒肉盖饭"
+	quest.70D9C70F9AB77144.quest_desc: [
+		"收集 1 份&6毛血旺&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.70D9C70F9AB77144.quest_subtitle: "大盘宴席"
+	quest.70D9C70F9AB77144.title: "毛血旺"
+	quest.71471DFE6723E021.quest_desc: ["收集 1 份&6烤末影龙肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.71471DFE6723E021.quest_subtitle: "基础熟食"
+	quest.71471DFE6723E021.title: "烤末影龙肉"
+	quest.719229E2BE5D6147.quest_desc: [
+		"收集 1 份&6四喜丸子&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.719229E2BE5D6147.quest_subtitle: "大盘宴席"
+	quest.719229E2BE5D6147.title: "四喜丸子"
+	quest.71AE53E1D6133E94.quest_desc: ["收集 1 份&6虚空海螺汤面&r，放在背包中即可完成；不消耗物品。"]
+	quest.71AE53E1D6133E94.quest_subtitle: "米面主食"
+	quest.71AE53E1D6133E94.title: "虚空海螺汤面"
+	quest.71BAC20AC54A8850.quest_desc: [
+		"收集 1 份&6苹果拼盘&r，放在背包中即可完成；不消耗物品。"
+		"这里收集整盘成品，与单份食物分别记录。"
+	]
+	quest.71BAC20AC54A8850.quest_subtitle: "拼盘与整盘点心"
+	quest.71BAC20AC54A8850.title: "苹果拼盘"
+	quest.71C8ABFAB74775FA.quest_desc: [
+		"&6东欧谷物饮品 · 面包也能成为风味起点&r"
+		"格瓦斯（Kvass）是一类与谷物、面包发酵有关的传统饮品，黑麦面包是常见原料之一。烘烤过的谷物带来面包皮与麦香，发酵则为它增加酸味和轻微气泡感。"
+		""
+		"格瓦斯的配方与工艺并不统一：自然发酵品和工业化调配饮料可能有明显差别，酒精含量也会随产品变化。因此，不能把所有格瓦斯都认作无酒精汽水，也不能仅凭颜色把它当成啤酒。"
+	]
+	quest.71C8ABFAB74775FA.quest_subtitle: "世界名酒"
+	quest.71C8ABFAB74775FA.title: "格瓦斯"
+	quest.721374CCCC82F580.quest_desc: ["收集 1 份&6下界果切拼盘&r，放在背包中即可完成；不消耗物品。"]
+	quest.721374CCCC82F580.quest_subtitle: "凉菜配食"
+	quest.721374CCCC82F580.title: "下界果切拼盘"
+	quest.7219D07E684F605B.quest_desc: [
+		"收集 1 份&6肠粉&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.7219D07E684F605B.quest_subtitle: "大盘宴席"
+	quest.7219D07E684F605B.title: "肠粉"
+	quest.727F64CE25705B6F.quest_desc: [
+		"收集 1 份&6下界风味刺身&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.727F64CE25705B6F.quest_subtitle: "大盘宴席"
+	quest.727F64CE25705B6F.title: "下界风味刺身"
+	quest.73C6289A4E521CC7.quest_desc: [
+		"收集 1 份&6疙瘩汤&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.73C6289A4E521CC7.quest_subtitle: "大盘宴席"
+	quest.73C6289A4E521CC7.title: "疙瘩汤"
+	quest.73C6AED262C29F5B.quest_desc: ["收集 1 份&6紫颂果籽饼干&r，放在背包中即可完成；不消耗物品。"]
+	quest.73C6AED262C29F5B.quest_subtitle: "甜点小食"
+	quest.73C6AED262C29F5B.title: "紫颂果籽饼干"
+	quest.73EEBE28B26BBFC6.quest_desc: ["收集 1 份&6恶魂布丁&r，放在背包中即可完成；不消耗物品。"]
+	quest.73EEBE28B26BBFC6.quest_subtitle: "甜点小食"
+	quest.73EEBE28B26BBFC6.title: "恶魂布丁"
+	quest.74293049B9E20214.quest_desc: [
+		"&6加勒比风味 · 椰子与朗姆基底&r"
+		"马利宝原味（Malibu Original）以加勒比朗姆为基底，加入椰子风味与甜味。虽然中文常称它为‘椰子朗姆酒’，理解其甜润风格时，将它看作椰子风味的朗姆利口酒更为贴切。"
+		""
+		"椰香描述的是风味，不代表整瓶酒只用椰子酿成。它常出现在热带风格调饮里，但马利宝是一款瓶装产品，‘椰林飘香’则是以菠萝、椰子和朗姆构成的鸡尾酒，两者各有身份。"
+	]
+	quest.74293049B9E20214.quest_subtitle: "世界名酒"
+	quest.74293049B9E20214.title: "马利宝椰子朗姆酒"
+	quest.742B29FE2D3B31CC.quest_desc: [
+		"&6Piña Colada · 菠萝、椰子与朗姆&r"
+		"椰林飘香的经典核心是白朗姆、椰子奶油和菠萝汁。国际调酒师协会的版本将这些材料与冰一起搅打，形成兼具热带果香与绵密口感的鸡尾酒。"
+		""
+		"菠萝提供酸甜，椰子奶油带来椰香与厚度，朗姆构成酒体。配方里的椰子制品有自己的甜度与质地，并不能与清淡的椰子水直接画等号；这杯酒的名字也不等同于某一个椰子朗姆品牌。"
+	]
+	quest.742B29FE2D3B31CC.quest_subtitle: "调制鸡尾酒"
+	quest.742B29FE2D3B31CC.title: "椰林飘香"
+	quest.7439B1EB45A09030.quest_desc: [
+		"收集 1 份&6绯红菌瓦罐汤&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.7439B1EB45A09030.quest_subtitle: "大盘宴席"
+	quest.7439B1EB45A09030.title: "绯红菌瓦罐汤"
+	quest.744222266FDDFC8E.quest_desc: ["收集 1 份&6黑苹果沙拉&r，放在背包中即可完成；不消耗物品。"]
+	quest.744222266FDDFC8E.quest_subtitle: "凉菜配食"
+	quest.744222266FDDFC8E.title: "黑苹果沙拉"
+	quest.74565B1C472E957D.quest_desc: [
+		"收集 1 份&6红蘑菇瓦罐汤&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.74565B1C472E957D.quest_subtitle: "大盘宴席"
+	quest.74565B1C472E957D.title: "红蘑菇瓦罐汤"
+	quest.74AB7B838EBFCA3C.quest_desc: ["收集 1 份&6灵魂浇汁烤肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.74AB7B838EBFCA3C.quest_subtitle: "风味热菜"
+	quest.74AB7B838EBFCA3C.title: "灵魂浇汁烤肉"
+	quest.74FE7231B4DD6F90.quest_desc: ["收集 1 份&6地三鲜&r，放在背包中即可完成；不消耗物品。"]
+	quest.74FE7231B4DD6F90.quest_subtitle: "风味热菜"
+	quest.74FE7231B4DD6F90.title: "地三鲜"
+	quest.75D4824D95E2D596.quest_desc: ["收集 1 份&6诡异蛋糕&r，放在背包中即可完成；不消耗物品。"]
+	quest.75D4824D95E2D596.quest_subtitle: "甜点小食"
+	quest.75D4824D95E2D596.title: "诡异蛋糕"
+	quest.761B23315DBDF01C.quest_desc: ["收集 1 份&6熟切制小肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.761B23315DBDF01C.quest_subtitle: "基础熟食"
+	quest.761B23315DBDF01C.title: "熟切制小肉"
+	quest.762A7301614F8311.quest_desc: [
+		"&6新娘自带补光，婚礼摄影师当场少搬两盏灯。&r"
+		""
+		"发光浆果汁与荧光墨囊，把夜光主题直接写进了原料单；好品质还能送上夜视。平常观酒色，可以用白色背景衬着杯子，更容易看清色调与深浅。这位新娘则连夜场都安排明白了。"
+		""
+		"&7你问婚礼几点开始？她说：等太阳下班。&r"
+	]
+	quest.762A7301614F8311.quest_subtitle: "酿造酒饮"
+	quest.762A7301614F8311.title: "夜光新娘"
+	quest.763037AB7D59A1E0.quest_desc: ["收集 1 份&6冻顶乌龙茶&r，放在背包中即可完成；不消耗物品。"]
+	quest.763037AB7D59A1E0.quest_subtitle: "茶饮奶茶"
+	quest.763037AB7D59A1E0.title: "冻顶乌龙茶"
+	quest.7669D42383C008AB.quest_desc: ["收集 1 份&6驴肉火烧&r，放在背包中即可完成；不消耗物品。"]
+	quest.7669D42383C008AB.quest_subtitle: "面点小吃"
+	quest.7669D42383C008AB.title: "驴肉火烧"
+	quest.76E57EF3BBD2D2E9.quest_desc: [
+		"收集 1 份&6一盘糍粑&r，放在背包中即可完成；不消耗物品。"
+		"这里收集整盘成品，与单份食物分别记录。"
+	]
+	quest.76E57EF3BBD2D2E9.quest_subtitle: "拼盘与整盘点心"
+	quest.76E57EF3BBD2D2E9.title: "一盘糍粑"
+	quest.7712A4FF27C21326.quest_desc: ["收集 1 份&6炽足兽炖下界疣&r，放在背包中即可完成；不消耗物品。"]
+	quest.7712A4FF27C21326.quest_subtitle: "汤羹炖煮"
+	quest.7712A4FF27C21326.title: "炽足兽炖下界疣"
+	quest.772604703B26AC4A.quest_desc: ["收集 1 份&6小鸡炖蘑菇&r，放在背包中即可完成；不消耗物品。"]
+	quest.772604703B26AC4A.quest_subtitle: "汤羹炖煮"
+	quest.772604703B26AC4A.title: "小鸡炖蘑菇"
+	quest.77533AB1ADADEC34.quest_desc: ["收集 1 份&6诡异烤串&r，放在背包中即可完成；不消耗物品。"]
+	quest.77533AB1ADADEC34.quest_subtitle: "风味烤串"
+	quest.77533AB1ADADEC34.title: "诡异烤串"
+	quest.77B44A1B50E0AC9B.quest_desc: ["收集 1 份&6灵魂炽足兽烤串&r，放在背包中即可完成；不消耗物品。"]
+	quest.77B44A1B50E0AC9B.quest_subtitle: "风味烤串"
+	quest.77B44A1B50E0AC9B.title: "灵魂炽足兽烤串"
+	quest.78353DAB5A9E36EA.quest_desc: [
+		"收集 1 份&6虚空羊排&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.78353DAB5A9E36EA.quest_subtitle: "大盘宴席"
+	quest.78353DAB5A9E36EA.title: "虚空羊排"
+	quest.78822BFF40DF7AEC.quest_desc: ["收集 1 份&6紫菜蛋花汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.78822BFF40DF7AEC.quest_subtitle: "汤羹炖煮"
+	quest.78822BFF40DF7AEC.title: "紫菜蛋花汤"
+	quest.788D5C9711E828F2.quest_desc: ["收集 1 份&6烤五花肉串&r，放在背包中即可完成；不消耗物品。"]
+	quest.788D5C9711E828F2.quest_subtitle: "炭火烤串"
+	quest.788D5C9711E828F2.title: "烤五花肉串"
+	quest.78FE34FE926B4ED5.quest_desc: [
+		"收集 1 份&6玉米胡萝卜排骨汤&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.78FE34FE926B4ED5.quest_subtitle: "大盘宴席"
+	quest.78FE34FE926B4ED5.title: "玉米胡萝卜排骨汤"
+	quest.795B4281DBFA7F20.quest_desc: [
+		"&6名字叫长相思，气质却清爽得像刚把前任删了。&r"
+		""
+		"长相思常带青草、醋栗、柑橘一类的香气，也能走向百香果般的热带果香。不同产地与成熟度会让它展现不同表情，干白风格则把这份鲜明香气收在利落的口感里。"
+		""
+		"&7思念归思念，别给前任发三百字品酒报告。&r"
+	]
+	quest.795B4281DBFA7F20.quest_subtitle: "酿造酒饮"
+	quest.795B4281DBFA7F20.title: "长相思干白"
+	quest.7A39D42FC7044073.quest_desc: [
+		"&6Gin & Tonic · 两种材料的风味对话&r"
+		"金汤力由金酒与汤力水构成，通常加入冰和柑橘装饰。金酒的杜松、柑橘或其他植物香气，与汤力水中奎宁带来的微苦相互配合，气泡则让口感更轻快。"
+		""
+		"汤力水本身就有甜味、苦味与香气，用普通苏打水替换后，整杯酒的风味结构会改变。因此，认识金汤力既要看金酒，也要看调和饮料；简单的材料数量，并不意味着风味只有一种。"
+	]
+	quest.7A39D42FC7044073.quest_subtitle: "调制鸡尾酒"
+	quest.7A39D42FC7044073.title: "金汤力"
+	quest.7A4A6A8C6EE474C0.quest_desc: ["收集 1 份&6野菌兔肉汤&r，放在背包中即可完成；不消耗物品。"]
+	quest.7A4A6A8C6EE474C0.quest_subtitle: "汤羹炖煮"
+	quest.7A4A6A8C6EE474C0.title: "野菌兔肉汤"
+	quest.7A8C6CAC2D82F41C.quest_desc: ["收集 1 份&6下界猪儿虫刺身&r，放在背包中即可完成；不消耗物品。"]
+	quest.7A8C6CAC2D82F41C.quest_subtitle: "风味热菜"
+	quest.7A8C6CAC2D82F41C.title: "下界猪儿虫刺身"
+	quest.7B74E1B120F8212C.quest_desc: ["收集 1 份&6火腿优格&r，放在背包中即可完成；不消耗物品。"]
+	quest.7B74E1B120F8212C.quest_subtitle: "风味热菜"
+	quest.7B74E1B120F8212C.title: "火腿优格"
+	quest.7B78072E18512A63.quest_desc: [
+		"收集 1 份&6水煮鱼&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.7B78072E18512A63.quest_subtitle: "大盘宴席"
+	quest.7B78072E18512A63.title: "水煮鱼"
+	quest.7BA9D95B11220F83.quest_desc: [
+		"收集 1 份&6水煮肉片&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.7BA9D95B11220F83.quest_subtitle: "大盘宴席"
+	quest.7BA9D95B11220F83.title: "水煮肉片"
+	quest.7BB5ED3E1B3F2654.quest_desc: ["收集 1 份&6红烧牛肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.7BB5ED3E1B3F2654.quest_subtitle: "风味热菜"
+	quest.7BB5ED3E1B3F2654.title: "红烧牛肉"
+	quest.7BD6E89688B1242E.quest_desc: [
+		"&6联动点心 · 波奇的布丁时间&r"
+		"‘波奇布丁’是模组的联动甜点，名称可联系到《孤独摇滚！》中后藤一里的昵称‘波奇’。物品还带有与海鸥有关的趣味提示，这些都是彩蛋叙事，不能当作现实食品的历史来源。"
+		""
+		"布丁这个名称本身涵盖多种甜点，既有利用蛋奶加热凝固的做法，也有借助凝胶原料成形的做法。模组为这份布丁设计了自己的水果与凝胶材料组合，它是一份游戏创作，并不代表所有布丁的配方。"
+	]
+	quest.7BD6E89688B1242E.quest_subtitle: "联动点心"
+	quest.7BD6E89688B1242E.title: "波奇布丁"
+	quest.7C496208C0D88D70.quest_desc: ["收集 1 份&6折耳根炒肉&r，放在背包中即可完成；不消耗物品。"]
+	quest.7C496208C0D88D70.quest_subtitle: "风味热菜"
+	quest.7C496208C0D88D70.title: "折耳根炒肉"
+	quest.7C829EDE5E217F4E.quest_desc: ["收集 1 份&6干锅鸡&r，放在背包中即可完成；不消耗物品。"]
+	quest.7C829EDE5E217F4E.quest_subtitle: "风味热菜"
+	quest.7C829EDE5E217F4E.title: "干锅鸡"
+	quest.7CCC1DB192454C26.quest_desc: [
+		"&6朗姆酒 · 清澈不等于未经熟成&r"
+		"百加得 Carta Blanca 是一款白朗姆。品牌介绍的制作过程包含美国白橡木桶熟成与木炭过滤，成品呈现轻盈的花果香风格，常被用来调制莫吉托、代基里等鸡尾酒。"
+		""
+		"看朗姆酒时，颜色只是线索：有些白朗姆也经过木桶熟成，之后再通过过滤减淡颜色。因此，清澈的外观不能直接等同于‘没有进过木桶’，更不能单凭颜色判断风味浓淡。"
+	]
+	quest.7CCC1DB192454C26.quest_subtitle: "世界名酒"
+	quest.7CCC1DB192454C26.title: "百加得白朗姆"
+	quest.7CDA7D42CEA005EC.quest_desc: [
+		"&6番茄汁开会，伏特加列席，胡椒宣布进入自由发言。&r"
+		""
+		"血腥玛丽以伏特加、番茄汁和柠檬汁为骨架，再用辣酱、伍斯特酱与盐等调出咸鲜和辛香。鸡尾酒也能走像料理一样的调味路线，酸、咸、辣一起出场，个性非常鲜明。"
+		""
+		"&7别人点酒，你像点了一份很有社交能力的液体沙拉。&r"
+	]
+	quest.7CDA7D42CEA005EC.quest_subtitle: "调制鸡尾酒"
+	quest.7CDA7D42CEA005EC.title: "血腥玛丽"
+	quest.7DE613FA40AFF7C1.quest_desc: [
+		"收集 1 份&6龙蛋煲&r，放在背包中即可完成；不消耗物品。"
+		"这是可摆放的大盘菜，收集对应菜品物品即可。"
+	]
+	quest.7DE613FA40AFF7C1.quest_subtitle: "大盘宴席"
+	quest.7DE613FA40AFF7C1.title: "龙蛋煲"
+	quest.7DF8BE69F3B43F36.quest_desc: ["收集 1 份&6薄荷紫颂慕斯&r，放在背包中即可完成；不消耗物品。"]
+	quest.7DF8BE69F3B43F36.quest_subtitle: "甜点小食"
+	quest.7DF8BE69F3B43F36.title: "薄荷紫颂慕斯"
+	quest.7E3AC53B7D4AC54F.quest_desc: ["收集 1 份&6干锅土豆片&r，放在背包中即可完成；不消耗物品。"]
+	quest.7E3AC53B7D4AC54F.quest_subtitle: "风味热菜"
+	quest.7E3AC53B7D4AC54F.title: "干锅土豆片"
+	quest.7E8B034A425CB03E.quest_desc: [
+		"&6中式饮品 · 乌梅的酸与桂花的香&r"
+		"酸梅汤常以乌梅为核心，搭配山楂、冰糖等熬煮，有些配方还会加入陈皮、甘草或桂花。它是煮制后过滤得到的饮品，并不是把新鲜梅子直接榨成果汁。"
+		""
+		"乌梅与山楂构成酸味骨架，糖用来调节酸甜，桂花则增加花香。各家配方和浓淡都有差别，因此‘酸梅汤’描述的是一类中式风味饮品，不是一张全国统一的配料表。"
+	]
+	quest.7E8B034A425CB03E.quest_subtitle: "清凉饮品"
+	quest.7E8B034A425CB03E.title: "酸梅汤"
+	quest.7F7662F3ADCE7A3B.quest_desc: [
+		"&6法国波尔多 · 1982 年份拉菲&r"
+		"这里的拉菲指拉菲罗斯柴尔德酒庄（Château Lafite Rothschild），位于法国波尔多的波亚克产区。‘1982’是葡萄酒的年份，表示酿酒葡萄所属的采收年份，并不是酒精度或在木桶里存放了多少年。"
+		""
+		"读懂一瓶葡萄酒，可以先看生产者、产区与年份。酒庄名说明谁酿造，产区说明葡萄来自哪里，年份则关联当年的生长与采收条件；同一酒庄的不同年份，也可能呈现不同风格。"
+	]
+	quest.7F7662F3ADCE7A3B.quest_subtitle: "世界名酒"
+	quest.7F7662F3ADCE7A3B.title: "拉菲1982"
+	task.735F089ED4CB16A2.title: "饮下长岛冰茶，听见命运的回响"
+}

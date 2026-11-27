@@ -1,0 +1,1174 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4f38e26fbe7bd7ef"
+	group: "3DDD51472462188C"
+	icon: {
+		id: "kaleidoscope_nether:soul_lamb_chop"
+	}
+	id: "4F38E26FBE7BD7EF"
+	images: [
+		{
+			height: 1.0d
+			id: "579F788559B1760C"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			id: "4CC9D5833DC310E1"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			id: "4D5CE417804DDE8E"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: -5.0d
+			y: 6.0d
+		}
+		{
+			height: 1.0d
+			id: "264CFEF1B7FCBAC5"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			height: 1.0d
+			id: "27E96CBD3D840B25"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: -5.0d
+			y: 12.0d
+		}
+		{
+			height: 1.0d
+			id: "50007C07D0F63801"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: -5.0d
+			y: 20.0d
+		}
+		{
+			height: 1.0d
+			id: "208EAC9C4C6BD69C"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: 6.0d
+			y: 24.0d
+		}
+		{
+			height: 1.0d
+			id: "68411D93159C3285"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: -5.0d
+			y: 30.0d
+		}
+		{
+			height: 1.0d
+			id: "7657AF69DAF7AF39"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: 6.0d
+			y: 32.0d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "kaleidoscope_nether:soul_lamb_chop"
+			}
+			id: "23B087BA3C24B11F"
+			optional: true
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "71CE5D4762DD4DFE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:cooked_strider_meat"
+			}
+			id: "583ED9EE42D55957"
+			tasks: [{
+				consume_items: false
+				id: "372026186ADEE8D2"
+				item: { count: 1, id: "kaleidoscope_nether:cooked_strider_meat" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:roasted_ham"
+			}
+			id: "1927BE7B8C89C74C"
+			tasks: [{
+				consume_items: false
+				id: "642788BA98D0C83F"
+				item: { count: 1, id: "kaleidoscope_nether:roasted_ham" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:roasted_ghast_tentacle"
+			}
+			id: "525056F5366527F3"
+			tasks: [{
+				consume_items: false
+				id: "72BF54CC20FBBB58"
+				item: { count: 1, id: "kaleidoscope_nether:roasted_ghast_tentacle" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:cooked_piglin_meat"
+			}
+			id: "03EAE538FA391890"
+			tasks: [{
+				consume_items: false
+				id: "1405802BEB73759F"
+				item: { count: 1, id: "kaleidoscope_nether:cooked_piglin_meat" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:soul_return_rice"
+			}
+			id: "2B1613B9DF1E5814"
+			tasks: [{
+				consume_items: false
+				id: "6DF12F7DEE4BD917"
+				item: { count: 1, id: "kaleidoscope_nether:soul_return_rice" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:ghast_pasta"
+			}
+			id: "6768810E83502674"
+			tasks: [{
+				consume_items: false
+				id: "1AA429638743521B"
+				item: { count: 1, id: "kaleidoscope_nether:ghast_pasta" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:star_ghast_pasta"
+			}
+			id: "382BA16BF45C419D"
+			tasks: [{
+				consume_items: false
+				id: "47196569E69117D0"
+				item: { count: 1, id: "kaleidoscope_nether:star_ghast_pasta" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:magma_cream_stir_fry_rice"
+			}
+			id: "0EA020DE4B52FB37"
+			tasks: [{
+				consume_items: false
+				id: "648471D553D3050D"
+				item: { count: 1, id: "kaleidoscope_nether:magma_cream_stir_fry_rice" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:mapo_tofu_rice"
+			}
+			id: "0BE41F126AE63C03"
+			tasks: [{
+				consume_items: false
+				id: "6C5CDFDEAD127997"
+				item: { count: 1, id: "kaleidoscope_nether:mapo_tofu_rice" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:chongqing_noodles"
+			}
+			id: "39060B4742EC46B7"
+			tasks: [{
+				consume_items: false
+				id: "63A1BFEF5201382B"
+				item: { count: 1, id: "kaleidoscope_nether:chongqing_noodles" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:luosifen"
+			}
+			id: "2AA2FC479FE619EE"
+			tasks: [{
+				consume_items: false
+				id: "007ACCC049F6C159"
+				item: { count: 1, id: "kaleidoscope_nether:luosifen" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:soul_stir_fry_meat_rice"
+			}
+			id: "702A02EB5C95C366"
+			tasks: [{
+				consume_items: false
+				id: "4AC276622D2DABF4"
+				item: { count: 1, id: "kaleidoscope_nether:soul_stir_fry_meat_rice" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:caramel_nether_caterpillar_rice"
+			}
+			id: "6770A7FB2F78CF8F"
+			tasks: [{
+				consume_items: false
+				id: "50844C002121AC97"
+				item: { count: 1, id: "kaleidoscope_nether:caramel_nether_caterpillar_rice" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:spicy_hoglin_ramen"
+			}
+			id: "001AC5FD5345B236"
+			tasks: [{
+				consume_items: false
+				id: "424335F31305A1F9"
+				item: { count: 1, id: "kaleidoscope_nether:spicy_hoglin_ramen" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:spicy_pot_rice"
+			}
+			id: "47007E786EA1F7E7"
+			tasks: [{
+				consume_items: false
+				id: "4A569FF4892EB1EE"
+				item: { count: 1, id: "kaleidoscope_nether:spicy_pot_rice" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:roujiamo"
+			}
+			id: "64E88CCE57B6B560"
+			tasks: [{
+				consume_items: false
+				id: "35A6A39A2B0E7CC8"
+				item: { count: 1, id: "kaleidoscope_nether:roujiamo" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 8.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:everlasting_flame_steak"
+			}
+			id: "004CB288EC8A7FC6"
+			tasks: [{
+				consume_items: false
+				id: "42D73BB8CA4B1D1B"
+				item: { count: 1, id: "kaleidoscope_nether:everlasting_flame_steak" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:lava_roasted_chicken"
+			}
+			id: "637F656CC41E9231"
+			tasks: [{
+				consume_items: false
+				id: "226761484523B4F2"
+				item: { count: 1, id: "kaleidoscope_nether:lava_roasted_chicken" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:braised_strider"
+			}
+			id: "0A05957A6EFE1355"
+			tasks: [{
+				consume_items: false
+				id: "559E54D6467D7875"
+				item: { count: 1, id: "kaleidoscope_nether:braised_strider" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:soul_glazed_roast"
+			}
+			id: "74AB7B838EBFCA3C"
+			tasks: [{
+				consume_items: false
+				id: "788016DDE462B23B"
+				item: { count: 1, id: "kaleidoscope_nether:soul_glazed_roast" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 8.0d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:gilded_barbaric_roast"
+			}
+			id: "22158C9E6547D6DB"
+			tasks: [{
+				consume_items: false
+				id: "57D821B815835C83"
+				item: { count: 1, id: "kaleidoscope_nether:gilded_barbaric_roast" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 10.0d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:nether_caterpillar_sashimi"
+			}
+			id: "7A8C6CAC2D82F41C"
+			tasks: [{
+				consume_items: false
+				id: "6E112DD5B91D55BD"
+				item: { count: 1, id: "kaleidoscope_nether:nether_caterpillar_sashimi" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:golden_roast"
+			}
+			id: "387996A90878654D"
+			tasks: [{
+				consume_items: false
+				id: "75A3094B76758A6E"
+				item: { count: 1, id: "kaleidoscope_nether:golden_roast" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:hoglin_tusk_braised_meat"
+			}
+			id: "11E7B69FDC49D34A"
+			tasks: [{
+				consume_items: false
+				id: "54ED1264A6AA3EFA"
+				item: { count: 1, id: "kaleidoscope_nether:hoglin_tusk_braised_meat" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:poisonous_ghast_roast"
+			}
+			id: "33777986D0FAD297"
+			tasks: [{
+				consume_items: false
+				id: "6B44AFEF5257FBEA"
+				item: { count: 1, id: "kaleidoscope_nether:poisonous_ghast_roast" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 8.0d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:soul_pepper_stir_fry"
+			}
+			id: "1CB577AC1CD4481A"
+			tasks: [{
+				consume_items: false
+				id: "4C16530AD232872B"
+				item: { count: 1, id: "kaleidoscope_nether:soul_pepper_stir_fry" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 10.0d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:strider_shell_stir_fry"
+			}
+			id: "2FAA97CB0F0C2081"
+			tasks: [{
+				consume_items: false
+				id: "27A39B16F96CD9D0"
+				item: { count: 1, id: "kaleidoscope_nether:strider_shell_stir_fry" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 16.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:ham_yogurt"
+			}
+			id: "7B74E1B120F8212C"
+			tasks: [{
+				consume_items: false
+				id: "1B1474B91895D32B"
+				item: { count: 1, id: "kaleidoscope_nether:ham_yogurt" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: 16.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:sauerkraut_fish"
+			}
+			id: "0FF17D9CEE16B81D"
+			tasks: [{
+				consume_items: false
+				id: "0BC64226E5486F26"
+				item: { count: 1, id: "kaleidoscope_nether:sauerkraut_fish" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 16.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:ruby_steak"
+			}
+			id: "29995AAB87C4BFAE"
+			tasks: [{
+				consume_items: false
+				id: "259DC7EB687A8116"
+				item: { count: 1, id: "kaleidoscope_nether:ruby_steak" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 8.0d
+			y: 16.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:magma_cream_stir_fry"
+			}
+			id: "1BC78E9EBC2A7BD1"
+			tasks: [{
+				consume_items: false
+				id: "0FCC9F4B256BA948"
+				item: { count: 1, id: "kaleidoscope_nether:magma_cream_stir_fry" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 10.0d
+			y: 16.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:mapo_tofu"
+			}
+			id: "309A5B6D8C887846"
+			tasks: [{
+				consume_items: false
+				id: "0093D8ABC793BE73"
+				item: { count: 1, id: "kaleidoscope_nether:mapo_tofu" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 18.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:soul_stir_fry_meat"
+			}
+			id: "20BBED623E7EACFC"
+			tasks: [{
+				consume_items: false
+				id: "6AAE67B206F1BB5F"
+				item: { count: 1, id: "kaleidoscope_nether:soul_stir_fry_meat" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:caramel_nether_caterpillar"
+			}
+			id: "662723EF0CEBDEE0"
+			tasks: [{
+				consume_items: false
+				id: "00F6B124F2E83143"
+				item: { count: 1, id: "kaleidoscope_nether:caramel_nether_caterpillar" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 18.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:warped_hoglin_tenderloin_stew"
+			}
+			id: "44E8C6495986DE07"
+			tasks: [{
+				consume_items: false
+				id: "2718E101E4B0E4B9"
+				item: { count: 1, id: "kaleidoscope_nether:warped_hoglin_tenderloin_stew" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:spicy_pot"
+			}
+			id: "43AFC0AEE6BD3A9C"
+			tasks: [{
+				consume_items: false
+				id: "1B48A9ACE9CAAF9E"
+				item: { count: 1, id: "kaleidoscope_nether:spicy_pot" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 10.0d
+			y: 18.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:garlic_oysters"
+			}
+			id: "448A4C781F62AEA1"
+			tasks: [{
+				consume_items: false
+				id: "4A59F0B57A74CC01"
+				item: { count: 1, id: "kaleidoscope_nether:garlic_oysters" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 20.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:nether_fries_platter"
+			}
+			id: "3F2151C8A1A78632"
+			tasks: [{
+				consume_items: false
+				id: "133C5DB7687C9991"
+				item: { count: 1, id: "kaleidoscope_nether:nether_fries_platter" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:fruit_platter"
+			}
+			id: "721374CCCC82F580"
+			tasks: [{
+				consume_items: false
+				id: "345B1E248C6A8360"
+				item: { count: 1, id: "kaleidoscope_nether:fruit_platter" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -7.0d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:crimson_salad"
+			}
+			id: "37486F617C35ACFE"
+			tasks: [{
+				consume_items: false
+				id: "75966E31435F3299"
+				item: { count: 1, id: "kaleidoscope_nether:crimson_salad" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -5.0d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:warped_salad"
+			}
+			id: "0C49CB914D880470"
+			tasks: [{
+				consume_items: false
+				id: "48ADFCD10C277164"
+				item: { count: 1, id: "kaleidoscope_nether:warped_salad" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -3.0d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:black_apple_salad"
+			}
+			id: "744222266FDDFC8E"
+			tasks: [{
+				consume_items: false
+				id: "2523A5EADED10542"
+				item: { count: 1, id: "kaleidoscope_nether:black_apple_salad" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -1.0d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:couples_lung_slice"
+			}
+			id: "521F0DBBECAAF078"
+			tasks: [{
+				consume_items: false
+				id: "0DA16E4BA130B245"
+				item: { count: 1, id: "kaleidoscope_nether:couples_lung_slice" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 16.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:star_stew"
+			}
+			id: "49DBB2CC5DBD65CE"
+			tasks: [{
+				consume_items: false
+				id: "7C3B43CB1D029D46"
+				item: { count: 1, id: "kaleidoscope_nether:star_stew" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 22.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:soul_soup"
+			}
+			id: "1906CA0D3E4C1DB1"
+			tasks: [{
+				consume_items: false
+				id: "2C92EA2A1EBF12FF"
+				item: { count: 1, id: "kaleidoscope_nether:soul_soup" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -7.0d
+			y: 22.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:wither_bone_soup"
+			}
+			id: "6A7DE3251C404C3F"
+			tasks: [{
+				consume_items: false
+				id: "43C20A3A0BAB92E2"
+				item: { count: 1, id: "kaleidoscope_nether:wither_bone_soup" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -5.0d
+			y: 22.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:strider_nether_wart_stew"
+			}
+			id: "7712A4FF27C21326"
+			tasks: [{
+				consume_items: false
+				id: "778B9F1B957064F4"
+				item: { count: 1, id: "kaleidoscope_nether:strider_nether_wart_stew" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -3.0d
+			y: 22.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:magma_cream_soup"
+			}
+			id: "1334108B42BC806B"
+			tasks: [{
+				consume_items: false
+				id: "418B10815B6179FC"
+				item: { count: 1, id: "kaleidoscope_nether:magma_cream_soup" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -1.0d
+			y: 22.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:poisonous_soup"
+			}
+			id: "3C024C412489E4B1"
+			tasks: [{
+				consume_items: false
+				id: "3082E757D13AD7AB"
+				item: { count: 1, id: "kaleidoscope_nether:poisonous_soup" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 24.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:blaze_soup"
+			}
+			id: "23DB297CC153F862"
+			tasks: [{
+				consume_items: false
+				id: "5C873B3AFBC8618E"
+				item: { count: 1, id: "kaleidoscope_nether:blaze_soup" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -7.0d
+			y: 24.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:crimson_magma_stew"
+			}
+			id: "26EA4B9CF692B08E"
+			tasks: [{
+				consume_items: false
+				id: "599E50177D93AA4B"
+				item: { count: 1, id: "kaleidoscope_nether:crimson_magma_stew" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -5.0d
+			y: 24.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:star_stew_meat"
+			}
+			id: "29890F03F1082D92"
+			tasks: [{
+				consume_items: false
+				id: "24D4D85098AAFF2F"
+				item: { count: 1, id: "kaleidoscope_nether:star_stew_meat" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -3.0d
+			y: 24.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:nether_reed_stew"
+			}
+			id: "5FA81F6B92B3DFF1"
+			tasks: [{
+				consume_items: false
+				id: "1E14A7CA479D4DEC"
+				item: { count: 1, id: "kaleidoscope_nether:nether_reed_stew" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -1.0d
+			y: 24.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:forgetfulness_soup"
+			}
+			id: "6E38F5E13A021C12"
+			tasks: [{
+				consume_items: false
+				id: "58DD091FEADA3CE7"
+				item: { count: 1, id: "kaleidoscope_nether:forgetfulness_soup" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 26.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:pepper_pork_belly_chicken_soup"
+			}
+			id: "5FE4FE16638C8323"
+			tasks: [{
+				consume_items: false
+				id: "1CFEC42E4877DEDA"
+				item: { count: 1, id: "kaleidoscope_nether:pepper_pork_belly_chicken_soup" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -7.0d
+			y: 26.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:ghast_kabob"
+			}
+			id: "1D0F2D08FDE60A5A"
+			tasks: [{
+				consume_items: false
+				id: "050B01A898060B9F"
+				item: { count: 1, id: "kaleidoscope_nether:ghast_kabob" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 26.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:soul_strider_kabob"
+			}
+			id: "77B44A1B50E0AC9B"
+			tasks: [{
+				consume_items: false
+				id: "35C1697F1C69DAA9"
+				item: { count: 1, id: "kaleidoscope_nether:soul_strider_kabob" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: 26.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:golden_kabob"
+			}
+			id: "0B39841CFAB35019"
+			tasks: [{
+				consume_items: false
+				id: "728B3A10D7C043CA"
+				item: { count: 1, id: "kaleidoscope_nether:golden_kabob" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 26.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:blazing_kabob"
+			}
+			id: "5AAA22159781A731"
+			tasks: [{
+				consume_items: false
+				id: "0A76DE8A790C7571"
+				item: { count: 1, id: "kaleidoscope_nether:blazing_kabob" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 8.0d
+			y: 26.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:crimson_kabob"
+			}
+			id: "3C16EFD5B0CE2B28"
+			tasks: [{
+				consume_items: false
+				id: "75698B398054B314"
+				item: { count: 1, id: "kaleidoscope_nether:crimson_kabob" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 10.0d
+			y: 26.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:warped_kabob"
+			}
+			id: "77533AB1ADADEC34"
+			tasks: [{
+				consume_items: false
+				id: "6E93729E53764CD8"
+				item: { count: 1, id: "kaleidoscope_nether:warped_kabob" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 28.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:soul_lamb_chop"
+			}
+			id: "350F5B21492294E5"
+			tasks: [{
+				consume_items: false
+				id: "6339E3F3FF2325ED"
+				item: { count: 1, id: "kaleidoscope_nether:soul_lamb_chop" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 32.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:braised_pork_rice"
+			}
+			id: "61AF79D54795540B"
+			tasks: [{
+				consume_items: false
+				id: "6EB76633145F8CC2"
+				item: { count: 1, id: "kaleidoscope_nether:braised_pork_rice" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -7.0d
+			y: 32.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:braised_lion_head"
+			}
+			id: "3E471EE6F64ECC19"
+			tasks: [{
+				consume_items: false
+				id: "29A0219938760135"
+				item: { count: 1, id: "kaleidoscope_nether:braised_lion_head" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -5.0d
+			y: 32.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:corn_carrot_pork_rib_soup"
+			}
+			id: "78FE34FE926B4ED5"
+			tasks: [{
+				consume_items: false
+				id: "0664DBBCC328CFCC"
+				item: { count: 1, id: "kaleidoscope_nether:corn_carrot_pork_rib_soup" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -3.0d
+			y: 32.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:magma_cream_pudding"
+			}
+			id: "4F402C9D95C056EA"
+			tasks: [{
+				consume_items: false
+				id: "72FFFB6BF6538788"
+				item: { count: 1, id: "kaleidoscope_nether:magma_cream_pudding" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 34.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:ghast_pudding"
+			}
+			id: "73EEBE28B26BBFC6"
+			tasks: [{
+				consume_items: false
+				id: "1C415932D7EC7CB3"
+				item: { count: 1, id: "kaleidoscope_nether:ghast_pudding" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: 34.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:lava_jelly"
+			}
+			id: "5AF34E62AC19AA95"
+			tasks: [{
+				consume_items: false
+				id: "10E393145888B196"
+				item: { count: 1, id: "kaleidoscope_nether:lava_jelly" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 34.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_nether:warped_cake"
+			}
+			id: "75D4824D95E2D596"
+			tasks: [{
+				consume_items: false
+				id: "497608319C23B53F"
+				item: { count: 1, id: "kaleidoscope_nether:warped_cake" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 8.0d
+			y: 34.0d
+		}
+	]
+}

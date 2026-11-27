@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7ed975877645d2e6"
+	group: ""
+	id: "7ED975877645D2E6"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		id: "7B5AF63E9A80EE83"
+		rewards: [{
+			auto: "invisible"
+			id: "7FE5371BCAC88993"
+			ignore_reward_blocking: true
+			stage: "使用铁砧"
+			team_reward: true
+			type: "gamestage"
+		}]
+		tasks: [{
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "4BC7DD1ED208B266"
+			stat: "minecraft:interact_with_anvil"
+			type: "stat"
+			value: 1
+		}]
+		x: -3.5d
+		y: -1.5d
+	}]
+}

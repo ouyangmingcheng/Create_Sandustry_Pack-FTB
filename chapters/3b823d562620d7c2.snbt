@@ -1,0 +1,814 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3b823d562620d7c2"
+	group: "3DDD51472462188C"
+	icon: {
+		id: "kaleidoscope_chinesefood:sichuan_boiled_fish"
+	}
+	id: "3B823D562620D7C2"
+	images: [
+		{
+			height: 1.0d
+			id: "45D690717C3655D6"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			id: "1502D805DA55620B"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			id: "19C11F8849420B5C"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			height: 1.0d
+			id: "3AFA4BAE29CCE5D3"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: -5.0d
+			y: 10.0d
+		}
+		{
+			height: 1.0d
+			id: "2410245F5C7D38BA"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: 6.0d
+			y: 14.0d
+		}
+		{
+			height: 1.0d
+			id: "70B80B8CDF55951E"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: -5.0d
+			y: 16.0d
+		}
+		{
+			height: 1.0d
+			id: "0AC25C724CBAFAD3"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: -5.0d
+			y: 22.0d
+		}
+		{
+			height: 1.0d
+			id: "6338F254E9CCC468"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: 6.0d
+			y: 22.0d
+		}
+		{
+			height: 1.0d
+			id: "7376B97A9A2FF4B1"
+			image: "#4031261C"
+			order: -1
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.0d
+			x: -5.0d
+			y: 28.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:sichuan_boiled_fish"
+			}
+			id: "6340CC5FE982EDB6"
+			optional: true
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "591E09752D7F214D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:wonton_noodles"
+			}
+			id: "2D3704030E7AD6F1"
+			tasks: [{
+				consume_items: false
+				id: "1098F31C84C3E0A0"
+				item: { count: 1, id: "kaleidoscope_chinesefood:wonton_noodles" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:century_egg_congee"
+			}
+			id: "26794065EBC5D64A"
+			tasks: [{
+				consume_items: false
+				id: "455E1E70112ACCDD"
+				item: { count: 1, id: "kaleidoscope_chinesefood:century_egg_congee" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:pumpkin_porridge"
+			}
+			id: "56BE06A2362AF2E0"
+			tasks: [{
+				consume_items: false
+				id: "7843EB1EFF3D4D30"
+				item: { count: 1, id: "kaleidoscope_chinesefood:pumpkin_porridge" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:twice_cooked_pork_rice"
+			}
+			id: "6303EFC88F707A07"
+			tasks: [{
+				consume_items: false
+				id: "3B36BA35BEE27C58"
+				item: { count: 1, id: "kaleidoscope_chinesefood:twice_cooked_pork_rice" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:stir_fried_yellow_beef_rice"
+			}
+			id: "368C4E44D16B5140"
+			tasks: [{
+				consume_items: false
+				id: "4D7FBFD58CCD7833"
+				item: { count: 1, id: "kaleidoscope_chinesefood:stir_fried_yellow_beef_rice" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:beef_with_scrambled_eggs_rice"
+			}
+			id: "08EC104691E2FF2D"
+			tasks: [{
+				consume_items: false
+				id: "43BDF4DBF91B9345"
+				item: { count: 1, id: "kaleidoscope_chinesefood:beef_with_scrambled_eggs_rice" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:stir_fried_three_fresh_vegetables_rice"
+			}
+			id: "5E2B4C7604496481"
+			tasks: [{
+				consume_items: false
+				id: "7C04108CD72081D5"
+				item: { count: 1, id: "kaleidoscope_chinesefood:stir_fried_three_fresh_vegetables_rice" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -7.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:big_plate_chicken_noodles"
+			}
+			id: "3CE715F60F3F56FC"
+			tasks: [{
+				consume_items: false
+				id: "72E9EF89572FB6A4"
+				item: { count: 1, id: "kaleidoscope_chinesefood:big_plate_chicken_noodles" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:tomato_egg_noodles"
+			}
+			id: "0D5BD3E4131FDAB1"
+			tasks: [{
+				consume_items: false
+				id: "2B0FB2FEC2540B14"
+				item: { count: 1, id: "kaleidoscope_chinesefood:tomato_egg_noodles" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:pork_chili_noodles"
+			}
+			id: "34683A5115DF6773"
+			tasks: [{
+				consume_items: false
+				id: "43BC2AE3E13B588C"
+				item: { count: 1, id: "kaleidoscope_chinesefood:pork_chili_noodles" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:yangzhou_fried_rice"
+			}
+			id: "0C442D4053C3E7E2"
+			tasks: [{
+				consume_items: false
+				id: "694407FAC58E67C0"
+				item: { count: 1, id: "kaleidoscope_chinesefood:yangzhou_fried_rice" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:lamb_pilaf"
+			}
+			id: "25564AEF547CFD88"
+			tasks: [{
+				consume_items: false
+				id: "1FF3084609826334"
+				item: { count: 1, id: "kaleidoscope_chinesefood:lamb_pilaf" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -7.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:sauerkraut_beef_noodles"
+			}
+			id: "2B2769A4AC0BBBA0"
+			tasks: [{
+				consume_items: false
+				id: "759DB8A2B6BCE993"
+				item: { count: 1, id: "kaleidoscope_chinesefood:sauerkraut_beef_noodles" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -5.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:sichuan_wonton"
+			}
+			id: "32C4A2EC5514B57D"
+			tasks: [{
+				consume_items: false
+				id: "41B07EDB30DA5C86"
+				item: { count: 1, id: "kaleidoscope_chinesefood:sichuan_wonton" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:twice_cooked_pork"
+			}
+			id: "47E004684F07DCF0"
+			tasks: [{
+				consume_items: false
+				id: "69CF5F219C4D173B"
+				item: { count: 1, id: "kaleidoscope_chinesefood:twice_cooked_pork" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:stir_fried_yellow_beef"
+			}
+			id: "21346BBFAA162939"
+			tasks: [{
+				consume_items: false
+				id: "1287F9634D97566D"
+				item: { count: 1, id: "kaleidoscope_chinesefood:stir_fried_yellow_beef" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:beef_with_scrambled_eggs"
+			}
+			id: "5A2F0B77F515F0E0"
+			tasks: [{
+				consume_items: false
+				id: "012A480B5E112B1E"
+				item: { count: 1, id: "kaleidoscope_chinesefood:beef_with_scrambled_eggs" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:stir_fried_three_fresh_vegetables"
+			}
+			id: "74FE7231B4DD6F90"
+			tasks: [{
+				consume_items: false
+				id: "782E1E72368DC602"
+				item: { count: 1, id: "kaleidoscope_chinesefood:stir_fried_three_fresh_vegetables" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:big_plate_chicken"
+			}
+			id: "1192E1AD9668CBB5"
+			tasks: [{
+				consume_items: false
+				id: "2E1FD1B58DA11DE9"
+				item: { count: 1, id: "kaleidoscope_chinesefood:big_plate_chicken" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:dry_pot_potatoes"
+			}
+			id: "7E3AC53B7D4AC54F"
+			tasks: [{
+				consume_items: false
+				id: "332234F7F5FDA011"
+				item: { count: 1, id: "kaleidoscope_chinesefood:dry_pot_potatoes" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:dry_pot_chicken"
+			}
+			id: "7C829EDE5E217F4E"
+			tasks: [{
+				consume_items: false
+				id: "1E5EE2606688C2D5"
+				item: { count: 1, id: "kaleidoscope_chinesefood:dry_pot_chicken" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:dry_pot_spare_ribs"
+			}
+			id: "2C01A9AC137A4755"
+			tasks: [{
+				consume_items: false
+				id: "29D5C05CFA93B090"
+				item: { count: 1, id: "kaleidoscope_chinesefood:dry_pot_spare_ribs" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:bamboo_steamed_egg"
+			}
+			id: "28C3AA78B8DF5D18"
+			tasks: [{
+				consume_items: false
+				id: "35DB6E2ACA4828F0"
+				item: { count: 1, id: "kaleidoscope_chinesefood:bamboo_steamed_egg" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:salted_egg"
+			}
+			id: "1773B2F4775BA41D"
+			tasks: [{
+				consume_items: false
+				id: "5047347078281FF0"
+				item: { count: 1, id: "kaleidoscope_chinesefood:salted_egg" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:century_egg"
+			}
+			id: "1372228963B5749C"
+			tasks: [{
+				consume_items: false
+				id: "34A5AF5A304740E7"
+				item: { count: 1, id: "kaleidoscope_chinesefood:century_egg" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:chinese_sauerkraut"
+			}
+			id: "341CEF531466D7A5"
+			tasks: [{
+				consume_items: false
+				id: "037BB1CFCFB6CFA0"
+				item: { count: 1, id: "kaleidoscope_chinesefood:chinese_sauerkraut" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:yangrou_paomo"
+			}
+			id: "1AFE45E4AD76F49E"
+			tasks: [{
+				consume_items: false
+				id: "02C9AA5CF607F912"
+				item: { count: 1, id: "kaleidoscope_chinesefood:yangrou_paomo" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:maocai"
+			}
+			id: "048AC19FC237679B"
+			tasks: [{
+				consume_items: false
+				id: "4920BDBE6B1AFB7B"
+				item: { count: 1, id: "kaleidoscope_chinesefood:maocai" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -7.0d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:seaweed_egg_drop_soup"
+			}
+			id: "78822BFF40DF7AEC"
+			tasks: [{
+				consume_items: false
+				id: "22A69474F8512660"
+				item: { count: 1, id: "kaleidoscope_chinesefood:seaweed_egg_drop_soup" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -5.0d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:tomato_egg_drop_soup"
+			}
+			id: "32C1C111DC64BEF8"
+			tasks: [{
+				consume_items: false
+				id: "09B23412985E0735"
+				item: { count: 1, id: "kaleidoscope_chinesefood:tomato_egg_drop_soup" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -3.0d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:four_joy_meatballs"
+			}
+			id: "719229E2BE5D6147"
+			tasks: [{
+				consume_items: false
+				id: "5837B4C09DC23E88"
+				item: { count: 1, id: "kaleidoscope_chinesefood:four_joy_meatballs" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 16.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:stuffed_eggplant"
+			}
+			id: "50520AA3F3C5D9F3"
+			tasks: [{
+				consume_items: false
+				id: "4D9F9AC28849F923"
+				item: { count: 1, id: "kaleidoscope_chinesefood:stuffed_eggplant" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: 16.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:steamed_rice_rolls"
+			}
+			id: "7219D07E684F605B"
+			tasks: [{
+				consume_items: false
+				id: "6ADA19FB55D7BAB7"
+				item: { count: 1, id: "kaleidoscope_chinesefood:steamed_rice_rolls" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 16.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:red_rice_roll"
+			}
+			id: "0AA0C6129BE84C40"
+			tasks: [{
+				consume_items: false
+				id: "1B3EF9CBE5AEB18A"
+				item: { count: 1, id: "kaleidoscope_chinesefood:red_rice_roll" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 8.0d
+			y: 16.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:yellow_croaker_tofu_soup"
+			}
+			id: "1C8BD16D03149173"
+			tasks: [{
+				consume_items: false
+				id: "53055B265D9BA1A2"
+				item: { count: 1, id: "kaleidoscope_chinesefood:yellow_croaker_tofu_soup" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 10.0d
+			y: 16.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:sichuan_boiled_fish"
+			}
+			id: "7B78072E18512A63"
+			tasks: [{
+				consume_items: false
+				id: "073C5C0514EEA055"
+				item: { count: 1, id: "kaleidoscope_chinesefood:sichuan_boiled_fish" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 18.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:sichuan_boiled_pork_slices"
+			}
+			id: "7BA9D95B11220F83"
+			tasks: [{
+				consume_items: false
+				id: "2329281CD03E5F15"
+				item: { count: 1, id: "kaleidoscope_chinesefood:sichuan_boiled_pork_slices" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:yellow_croaker_soup"
+			}
+			id: "3E9790CBDB54EADD"
+			tasks: [{
+				consume_items: false
+				id: "68B260F1F104ACE8"
+				item: { count: 1, id: "kaleidoscope_chinesefood:yellow_croaker_soup" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 18.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:golden_apple_platter"
+			}
+			id: "2EDB8E1585E401AC"
+			tasks: [{
+				consume_items: false
+				id: "228F52CA5095E1C0"
+				item: { count: 1, id: "kaleidoscope_chinesefood:golden_apple_platter" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 18.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:enchanted_golden_apple_platter"
+			}
+			id: "44A2B26E4EE3E1CC"
+			tasks: [{
+				consume_items: false
+				id: "1257EC37CD48C34A"
+				item: { count: 1, id: "kaleidoscope_chinesefood:enchanted_golden_apple_platter" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -7.0d
+			y: 18.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:mooncake"
+			}
+			id: "369BD60DEAF95AF3"
+			tasks: [{
+				consume_items: false
+				id: "24BB755E3F0F06BC"
+				item: { count: 1, id: "kaleidoscope_chinesefood:mooncake" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 24.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:douzhi"
+			}
+			id: "0C7BE8875FDCE76F"
+			tasks: [{
+				consume_items: false
+				id: "17DC82C86EF6ED5E"
+				item: { count: 1, id: "kaleidoscope_chinesefood:douzhi" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 24.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:dianhong_tea"
+			}
+			id: "35B713E773A3F295"
+			tasks: [{
+				consume_items: false
+				id: "0D7E5F9B9A90F64C"
+				item: { count: 1, id: "kaleidoscope_chinesefood:dianhong_tea" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: 24.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_chinesefood:hk_milk_tea"
+			}
+			id: "6EE041FB1CC4AE06"
+			tasks: [{
+				consume_items: false
+				id: "45024CB9A316AA64"
+				item: { count: 1, id: "kaleidoscope_chinesefood:hk_milk_tea" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 24.0d
+		}
+		{
+			icon: {
+				id: "kaleidoscope_twilight:frozen_bun"
+			}
+			id: "233EFAAC4F1FBDC6"
+			tasks: [{
+				consume_items: false
+				id: "4E5DD8F7494B5752"
+				item: { count: 1, id: "kaleidoscope_twilight:frozen_bun" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 30.0d
+		}
+	]
+}
